@@ -1,563 +1,593 @@
 {
   "version": "1.0",
   "last_trained": "2026-03-14T21:28:48.266005",
-  "last_daily_update": "2026-12-14T02:29:30.969931",
+  "last_daily_update": "2026-12-15T08:34:35.361072",
   "training_status": "trained",
   "training_log": [
     {
-      "time": "2026-12-14T02:24:07.541838",
+      "time": "2026-12-15T08:26:27.628678",
       "level": "INFO",
-      "message": "[02:24:07] INFO: EDGE Predict v1.0 starting in mode: update"
+      "message": "[08:26:27] INFO: EDGE Predict v1.0 starting in mode: update"
     },
     {
-      "time": "2026-12-14T02:24:07.541915",
+      "time": "2026-12-15T08:26:27.628774",
       "level": "INFO",
-      "message": "[02:24:07] INFO: BallDontLie key: set"
+      "message": "[08:26:27] INFO: BallDontLie key: set"
     },
     {
-      "time": "2026-12-14T02:24:07.541969",
+      "time": "2026-12-15T08:26:27.628840",
       "level": "INFO",
-      "message": "[02:24:07] INFO: Odds API key:    set"
+      "message": "[08:26:27] INFO: Odds API key:    set"
     },
     {
-      "time": "2026-12-14T02:24:07.542002",
+      "time": "2026-12-15T08:26:27.628894",
       "level": "INFO",
-      "message": "[02:24:07] INFO: OpenWeather key: set"
+      "message": "[08:26:27] INFO: OpenWeather key: set"
     },
     {
-      "time": "2026-12-14T02:24:07.542037",
+      "time": "2026-12-15T08:26:27.628954",
       "level": "INFO",
-      "message": "[02:24:07] INFO: XGBoost:         available"
+      "message": "[08:26:27] INFO: XGBoost:         available"
     },
     {
-      "time": "2026-12-14T02:24:07.597531",
+      "time": "2026-12-15T08:26:27.690580",
       "level": "INFO",
-      "message": "[02:24:07] INFO: XGBoost models loaded: ['nfl', 'nba', 'mlb', 'nhl', 'ncaaf', 'ncaabm', 'ncaabw']"
+      "message": "[08:26:27] INFO: XGBoost models loaded: ['nfl', 'nba', 'mlb', 'nhl', 'ncaaf', 'ncaabm', 'ncaabw']"
     },
     {
-      "time": "2026-12-14T02:24:07.672772",
+      "time": "2026-12-15T08:26:27.767721",
       "level": "INFO",
-      "message": "[02:24:07] INFO: Data loaded (version: 1.0)"
+      "message": "[08:26:27] INFO: Data loaded (version: 1.0)"
     },
     {
-      "time": "2026-12-14T02:24:07.674588",
+      "time": "2026-12-15T08:26:27.769663",
       "level": "INFO",
-      "message": "[02:24:07] INFO: Running daily update..."
+      "message": "[08:26:27] INFO: Running daily update..."
     },
     {
-      "time": "2026-12-14T02:24:08.678983",
+      "time": "2026-12-15T08:26:29.677916",
       "level": "INFO",
-      "message": "[02:24:08] INFO: [edge] Fetching market and sentiment signals..."
+      "message": "[08:26:29] INFO: [edge] Fetching market and sentiment signals..."
     },
     {
-      "time": "2026-12-14T02:24:08.679118",
+      "time": "2026-12-15T08:26:29.678051",
       "level": "INFO",
-      "message": "[02:24:08] INFO: [edge] Starting update..."
+      "message": "[08:26:29] INFO: [edge] Starting update..."
     },
     {
-      "time": "2026-12-14T02:24:08.679412",
+      "time": "2026-12-15T08:26:29.678280",
       "level": "INFO",
-      "message": "[02:24:08] INFO: [edge] Adaptive learning updated."
+      "message": "[08:26:29] INFO: [edge] Adaptive learning updated."
     },
     {
-      "time": "2026-12-14T02:24:08.679491",
+      "time": "2026-12-15T08:26:29.678375",
       "level": "INFO",
-      "message": "[02:24:08] INFO: [edge] Fetching odds lines..."
+      "message": "[08:26:29] INFO: [edge] Fetching odds lines..."
     },
     {
-      "time": "2026-12-14T02:24:09.351359",
+      "time": "2026-12-15T08:26:30.621241",
       "level": "INFO",
-      "message": "[02:24:09] INFO: [edge] Fetching Polymarket probabilities..."
+      "message": "[08:26:30] INFO: [edge] Fetching Polymarket probabilities..."
     },
     {
-      "time": "2026-12-14T02:24:09.426901",
+      "time": "2026-12-15T08:26:30.828218",
       "level": "INFO",
-      "message": "[02:24:09] INFO: [edge] Polymarket: matched 0 markets"
+      "message": "[08:26:30] INFO: [edge] Polymarket: matched 0 markets"
     },
     {
-      "time": "2026-12-14T02:24:09.427142",
+      "time": "2026-12-15T08:26:30.828811",
       "level": "INFO",
-      "message": "[02:24:09] INFO: [edge] Gathering sentiment signals..."
+      "message": "[08:26:30] INFO: [edge] Gathering sentiment signals..."
     },
     {
-      "time": "2026-12-14T02:26:51.987666",
+      "time": "2026-12-15T08:29:45.386838",
       "level": "INFO",
-      "message": "[02:26:51] INFO: [edge] Complete. Sharp signals: 352, Sentiment: 145, Prediction markets: 0"
+      "message": "[08:29:45] INFO: [edge] Complete. Sharp signals: 352, Sentiment: 199, Prediction markets: 0"
     },
     {
-      "time": "2026-12-14T02:26:51.987735",
+      "time": "2026-12-15T08:29:45.386896",
       "level": "INFO",
-      "message": "[02:26:51] INFO: [edge] Complete."
+      "message": "[08:29:45] INFO: [edge] Complete."
     },
     {
-      "time": "2026-12-14T02:26:51.987786",
+      "time": "2026-12-15T08:29:45.386926",
       "level": "INFO",
-      "message": "[02:26:51] INFO: [scout] Fetching lineup and official data..."
+      "message": "[08:29:45] INFO: [scout] Fetching lineup and official data..."
     },
     {
-      "time": "2026-12-14T02:26:51.987854",
+      "time": "2026-12-15T08:29:45.386996",
       "level": "INFO",
-      "message": "[02:26:51] INFO: [scout] Starting update..."
+      "message": "[08:29:45] INFO: [scout] Starting update..."
     },
     {
-      "time": "2026-12-14T02:27:03.245172",
+      "time": "2026-12-15T08:29:50.040647",
       "level": "INFO",
-      "message": "[02:27:03] INFO: [scout] Complete. Lineup adjustments: 145, Official assignments: 0"
+      "message": "[08:29:50] INFO: [scout] Complete. Lineup adjustments: 199, Official assignments: 0"
     },
     {
-      "time": "2026-12-14T02:27:03.245245",
+      "time": "2026-12-15T08:29:50.040715",
       "level": "INFO",
-      "message": "[02:27:03] INFO: [scout] Complete."
+      "message": "[08:29:50] INFO: [scout] Complete."
     },
     {
-      "time": "2026-12-14T02:27:03.245306",
+      "time": "2026-12-15T08:29:50.040782",
       "level": "INFO",
-      "message": "[02:27:03] INFO: Fetching standings: nfl"
+      "message": "[08:29:50] INFO: Fetching standings: nfl"
     },
     {
-      "time": "2026-12-14T02:27:03.359326",
+      "time": "2026-12-15T08:29:50.179513",
       "level": "WARNING",
-      "message": "[02:27:03] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/football/nfl/s"
+      "message": "[08:29:50] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/football/nfl/s"
     },
     {
-      "time": "2026-12-14T02:27:03.860316",
+      "time": "2026-12-15T08:29:50.680693",
       "level": "INFO",
-      "message": "[02:27:03] INFO: Fetching standings: nba"
+      "message": "[08:29:50] INFO: Fetching standings: nba"
     },
     {
-      "time": "2026-12-14T02:27:03.951336",
+      "time": "2026-12-15T08:29:50.806283",
       "level": "WARNING",
-      "message": "[02:27:03] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
+      "message": "[08:29:50] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
     },
     {
-      "time": "2026-12-14T02:27:04.452283",
+      "time": "2026-12-15T08:29:51.307523",
       "level": "INFO",
-      "message": "[02:27:04] INFO: Fetching standings: mlb"
+      "message": "[08:29:51] INFO: Fetching standings: mlb"
     },
     {
-      "time": "2026-12-14T02:27:04.521457",
+      "time": "2026-12-15T08:29:51.450420",
       "level": "WARNING",
-      "message": "[02:27:04] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/s"
+      "message": "[08:29:51] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/s"
     },
     {
-      "time": "2026-12-14T02:27:05.022266",
+      "time": "2026-12-15T08:29:51.951629",
       "level": "INFO",
-      "message": "[02:27:05] INFO: Fetching standings: nhl"
+      "message": "[08:29:51] INFO: Fetching standings: nhl"
     },
     {
-      "time": "2026-12-14T02:27:05.091043",
+      "time": "2026-12-15T08:29:52.106336",
       "level": "WARNING",
-      "message": "[02:27:05] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/sta"
+      "message": "[08:29:52] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/sta"
     },
     {
-      "time": "2026-12-14T02:27:05.591866",
+      "time": "2026-12-15T08:29:52.607511",
       "level": "INFO",
-      "message": "[02:27:05] INFO: Fetching standings: ncaaf"
+      "message": "[08:29:52] INFO: Fetching standings: ncaaf"
     },
     {
-      "time": "2026-12-14T02:27:05.644716",
+      "time": "2026-12-15T08:29:52.781673",
       "level": "WARNING",
-      "message": "[02:27:05] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/football/colle"
+      "message": "[08:29:52] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/football/colle"
     },
     {
-      "time": "2026-12-14T02:27:06.145693",
+      "time": "2026-12-15T08:29:53.283160",
       "level": "INFO",
-      "message": "[02:27:06] INFO: Fetching standings: ncaabm"
+      "message": "[08:29:53] INFO: Fetching standings: ncaabm"
     },
     {
-      "time": "2026-12-14T02:27:06.194107",
+      "time": "2026-12-15T08:29:53.489313",
       "level": "WARNING",
-      "message": "[02:27:06] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/men"
+      "message": "[08:29:53] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/men"
     },
     {
-      "time": "2026-12-14T02:27:06.694883",
+      "time": "2026-12-15T08:29:53.990528",
       "level": "INFO",
-      "message": "[02:27:06] INFO: Fetching standings: ncaabw"
+      "message": "[08:29:53] INFO: Fetching standings: ncaabw"
     },
     {
-      "time": "2026-12-14T02:27:06.764777",
+      "time": "2026-12-15T08:29:54.129310",
       "level": "WARNING",
-      "message": "[02:27:06] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/wom"
+      "message": "[08:29:54] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/wom"
     },
     {
-      "time": "2026-12-14T02:27:07.265607",
+      "time": "2026-12-15T08:29:54.630497",
       "level": "INFO",
-      "message": "[02:27:07] INFO: Generating predictions: nfl"
+      "message": "[08:29:54] INFO: Generating predictions: nfl"
     },
     {
-      "time": "2026-12-14T02:27:07.303476",
+      "time": "2026-12-15T08:29:54.748501",
       "level": "INFO",
-      "message": "[02:27:07] INFO: ESPN scoreboard nfl: 15 games"
+      "message": "[08:29:54] INFO: ESPN scoreboard nfl: 15 games"
     },
     {
-      "time": "2026-12-14T02:27:07.408826",
+      "time": "2026-12-15T08:29:54.868333",
       "level": "WARNING",
-      "message": "[02:27:07] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/americanfootball_nfl/"
+      "message": "[08:29:54] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/americanfootball_nfl/"
     },
     {
-      "time": "2026-12-14T02:27:07.589148",
+      "time": "2026-12-15T08:29:55.027621",
       "level": "INFO",
-      "message": "[02:27:07] INFO: [mind] LSTM models loaded: ['nfl', 'nba', 'mlb', 'nhl', 'ncaabm', 'ncaabw']"
+      "message": "[08:29:55] INFO: [mind] LSTM models loaded: ['nfl', 'nba', 'mlb', 'nhl', 'ncaabm', 'ncaabw']"
     },
     {
-      "time": "2026-12-14T02:27:09.762681",
+      "time": "2026-12-15T08:29:58.216120",
       "level": "INFO",
-      "message": "[02:27:09] INFO:   nfl: 15 predictions generated"
+      "message": "[08:29:58] INFO:   nfl: 15 predictions generated"
     },
     {
-      "time": "2026-12-14T02:27:10.062943",
+      "time": "2026-12-15T08:29:58.516375",
       "level": "INFO",
-      "message": "[02:27:10] INFO: Generating predictions: nba"
+      "message": "[08:29:58] INFO: Generating predictions: nba"
     },
     {
-      "time": "2026-12-14T02:27:10.098658",
+      "time": "2026-12-15T08:29:58.645295",
       "level": "INFO",
-      "message": "[02:27:10] INFO: ESPN scoreboard nba: 6 games"
+      "message": "[08:29:58] INFO: ESPN scoreboard nba: 11 games"
     },
     {
-      "time": "2026-12-14T02:27:10.209147",
+      "time": "2026-12-15T08:29:58.737913",
       "level": "WARNING",
-      "message": "[02:27:10] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
+      "message": "[08:29:58] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
     },
     {
-      "time": "2026-12-14T02:27:10.519704",
+      "time": "2026-12-15T08:29:59.339973",
       "level": "INFO",
-      "message": "[02:27:10] INFO:   nba: 6 predictions generated"
+      "message": "[08:29:59] INFO:   nba: 11 predictions generated"
     },
     {
-      "time": "2026-12-14T02:27:10.819916",
+      "time": "2026-12-15T08:29:59.640218",
       "level": "INFO",
-      "message": "[02:27:10] INFO: Generating predictions: mlb"
+      "message": "[08:29:59] INFO: Generating predictions: mlb"
     },
     {
-      "time": "2026-12-14T02:27:10.861624",
+      "time": "2026-12-15T08:29:59.782462",
       "level": "INFO",
-      "message": "[02:27:10] INFO: ESPN scoreboard mlb: 16 games"
+      "message": "[08:29:59] INFO: ESPN scoreboard mlb: 16 games"
     },
     {
-      "time": "2026-12-14T02:27:10.861800",
+      "time": "2026-12-15T08:29:59.782627",
       "level": "INFO",
-      "message": "[02:27:10] INFO:   mlb is out of regular season (03-20–10-31) — skipping predictions"
+      "message": "[08:29:59] INFO:   mlb is out of regular season (03-20–10-31) — skipping predictions"
     },
     {
-      "time": "2026-12-14T02:27:10.861847",
+      "time": "2026-12-15T08:29:59.782672",
       "level": "INFO",
-      "message": "[02:27:10] INFO: Generating predictions: nhl"
+      "message": "[08:29:59] INFO: Generating predictions: nhl"
     },
     {
-      "time": "2026-12-14T02:27:10.895514",
+      "time": "2026-12-15T08:29:59.896515",
       "level": "INFO",
-      "message": "[02:27:10] INFO: ESPN scoreboard nhl: 4 games"
+      "message": "[08:29:59] INFO: ESPN scoreboard nhl: 5 games"
     },
     {
-      "time": "2026-12-14T02:27:11.043970",
+      "time": "2026-12-15T08:30:00.016159",
       "level": "WARNING",
-      "message": "[02:27:11] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds"
+      "message": "[08:30:00] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds"
     },
     {
-      "time": "2026-12-14T02:27:11.251304",
+      "time": "2026-12-15T08:30:00.264051",
       "level": "INFO",
-      "message": "[02:27:11] INFO:   nhl: 4 predictions generated"
+      "message": "[08:30:00] INFO:   nhl: 5 predictions generated"
     },
     {
-      "time": "2026-12-14T02:27:11.551484",
+      "time": "2026-12-15T08:30:00.564308",
       "level": "INFO",
-      "message": "[02:27:11] INFO: Generating predictions: ncaaf"
+      "message": "[08:30:00] INFO: Generating predictions: ncaaf"
     },
     {
-      "time": "2026-12-14T02:27:11.600558",
+      "time": "2026-12-15T08:30:00.811246",
       "level": "INFO",
-      "message": "[02:27:11] INFO: ESPN scoreboard ncaaf: 50 games"
+      "message": "[08:30:00] INFO: ESPN scoreboard ncaaf: 50 games"
     },
     {
-      "time": "2026-12-14T02:27:11.704581",
+      "time": "2026-12-15T08:30:00.940194",
       "level": "WARNING",
-      "message": "[02:27:11] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/americanfootball_ncaa"
+      "message": "[08:30:00] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/americanfootball_ncaa"
     },
     {
-      "time": "2026-12-14T02:27:12.219467",
+      "time": "2026-12-15T08:30:01.172254",
       "level": "WARNING",
-      "message": "[02:27:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:30:01] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:27:12.357531",
+      "time": "2026-12-15T08:30:01.378390",
       "level": "WARNING",
-      "message": "[02:27:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:30:01] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:27:12.508484",
-      "level": "WARNING",
-      "message": "[02:27:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:12.665476",
-      "level": "WARNING",
-      "message": "[02:27:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:12.941014",
-      "level": "WARNING",
-      "message": "[02:27:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:13.217445",
-      "level": "WARNING",
-      "message": "[02:27:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:13.382514",
-      "level": "WARNING",
-      "message": "[02:27:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:55.489597",
+      "time": "2026-12-15T08:30:43.521504",
       "level": "ERROR",
-      "message": "[02:27:55] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+      "message": "[08:30:43] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
     },
     {
-      "time": "2026-12-14T02:27:55.759658",
+      "time": "2026-12-15T08:30:43.741275",
       "level": "WARNING",
-      "message": "[02:27:55] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:30:43] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:27:55.921460",
+      "time": "2026-12-15T08:30:43.955527",
       "level": "WARNING",
-      "message": "[02:27:55] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:30:43] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:27:56.082507",
+      "time": "2026-12-15T08:30:44.160585",
       "level": "WARNING",
-      "message": "[02:27:56] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:30:44] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:27:56.261690",
-      "level": "WARNING",
-      "message": "[02:27:56] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:27:56.432426",
-      "level": "WARNING",
-      "message": "[02:27:56] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:28:38.620156",
+      "time": "2026-12-15T08:31:26.335040",
       "level": "ERROR",
-      "message": "[02:28:38] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+      "message": "[08:31:26] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
     },
     {
-      "time": "2026-12-14T02:28:38.779306",
+      "time": "2026-12-15T08:31:26.557607",
       "level": "WARNING",
-      "message": "[02:28:38] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:31:26] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:28:38.963723",
+      "time": "2026-12-15T08:31:26.662929",
       "level": "WARNING",
-      "message": "[02:28:38] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:31:26] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:28:39.125145",
-      "level": "WARNING",
-      "message": "[02:28:39] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:28:39.203583",
-      "level": "WARNING",
-      "message": "[02:28:39] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:28:39.388529",
-      "level": "WARNING",
-      "message": "[02:28:39] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:28:39.570062",
-      "level": "WARNING",
-      "message": "[02:28:39] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
-    },
-    {
-      "time": "2026-12-14T02:29:21.667332",
+      "time": "2026-12-15T08:32:08.853228",
       "level": "ERROR",
-      "message": "[02:29:21] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+      "message": "[08:32:08] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.216476",
+      "time": "2026-12-15T08:32:09.208256",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:09] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.382213",
+      "time": "2026-12-15T08:32:09.422405",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:09] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.544409",
+      "time": "2026-12-15T08:32:09.841815",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:09] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.616489",
+      "time": "2026-12-15T08:32:10.054518",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:10] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.778260",
+      "time": "2026-12-15T08:32:10.279000",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:10] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:22.940672",
+      "time": "2026-12-15T08:32:10.473056",
       "level": "WARNING",
-      "message": "[02:29:22] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:10] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:23.663152",
+      "time": "2026-12-15T08:32:10.688008",
       "level": "WARNING",
-      "message": "[02:29:23] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:10] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:23.934598",
+      "time": "2026-12-15T08:32:11.230219",
       "level": "WARNING",
-      "message": "[02:29:23] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:11] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:24.330648",
+      "time": "2026-12-15T08:32:11.453177",
       "level": "WARNING",
-      "message": "[02:29:24] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:11] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:24.497667",
+      "time": "2026-12-15T08:32:11.657124",
       "level": "WARNING",
-      "message": "[02:29:24] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:11] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:24.656368",
+      "time": "2026-12-15T08:32:11.880601",
       "level": "WARNING",
-      "message": "[02:29:24] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:11] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:24.817554",
+      "time": "2026-12-15T08:32:12.101100",
       "level": "WARNING",
-      "message": "[02:29:24] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+      "message": "[08:32:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
     },
     {
-      "time": "2026-12-14T02:29:25.151716",
+      "time": "2026-12-15T08:32:12.862974",
+      "level": "WARNING",
+      "message": "[08:32:12] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:13.074579",
+      "level": "WARNING",
+      "message": "[08:32:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:13.294050",
+      "level": "WARNING",
+      "message": "[08:32:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:13.404153",
+      "level": "WARNING",
+      "message": "[08:32:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:13.623837",
+      "level": "WARNING",
+      "message": "[08:32:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:13.800629",
+      "level": "WARNING",
+      "message": "[08:32:13] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:14.878327",
+      "level": "WARNING",
+      "message": "[08:32:14] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:15.295359",
+      "level": "WARNING",
+      "message": "[08:32:15] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:15.892668",
+      "level": "WARNING",
+      "message": "[08:32:15] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:16.085073",
+      "level": "WARNING",
+      "message": "[08:32:16] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:16.311187",
+      "level": "WARNING",
+      "message": "[08:32:16] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:16.552365",
+      "level": "WARNING",
+      "message": "[08:32:16] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:32:58.710876",
+      "level": "ERROR",
+      "message": "[08:32:58] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+    },
+    {
+      "time": "2026-12-15T08:33:41.156143",
+      "level": "ERROR",
+      "message": "[08:33:41] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+    },
+    {
+      "time": "2026-12-15T08:33:41.381197",
+      "level": "WARNING",
+      "message": "[08:33:41] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:34:23.584593",
+      "level": "ERROR",
+      "message": "[08:34:23] ERROR: Timeout after 2 attempts: https://api.open-meteo.com/v1/forecast"
+    },
+    {
+      "time": "2026-12-15T08:34:23.800663",
+      "level": "WARNING",
+      "message": "[08:34:23] WARNING: HTTP 404 from https://api.openweathermap.org/data/2.5/forecast"
+    },
+    {
+      "time": "2026-12-15T08:34:23.806426",
       "level": "INFO",
-      "message": "[02:29:25] INFO:   ncaaf: 50 predictions generated"
+      "message": "[08:34:23] INFO:   ncaaf: 50 predictions generated"
     },
     {
-      "time": "2026-12-14T02:29:25.451910",
+      "time": "2026-12-15T08:34:24.106655",
       "level": "INFO",
-      "message": "[02:29:25] INFO: Generating predictions: ncaabm"
+      "message": "[08:34:24] INFO: Generating predictions: ncaabm"
     },
     {
-      "time": "2026-12-14T02:29:25.510945",
+      "time": "2026-12-15T08:34:24.336479",
       "level": "INFO",
-      "message": "[02:29:25] INFO: ESPN scoreboard ncaabm: 4 games"
+      "message": "[08:34:24] INFO: ESPN scoreboard ncaabm: 16 games"
     },
     {
-      "time": "2026-12-14T02:29:25.648303",
+      "time": "2026-12-15T08:34:24.475969",
       "level": "WARNING",
-      "message": "[02:29:25] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds"
+      "message": "[08:34:24] WARNING: HTTP 401 from https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds"
     },
     {
-      "time": "2026-12-14T02:29:25.848133",
+      "time": "2026-12-15T08:34:25.319384",
       "level": "INFO",
-      "message": "[02:29:25] INFO:   ncaabm: 4 predictions generated"
+      "message": "[08:34:25] INFO:   ncaabm: 16 predictions generated"
     },
     {
-      "time": "2026-12-14T02:29:26.148331",
+      "time": "2026-12-15T08:34:25.619656",
       "level": "INFO",
-      "message": "[02:29:26] INFO: Generating predictions: ncaabw"
+      "message": "[08:34:25] INFO: Generating predictions: ncaabw"
     },
     {
-      "time": "2026-12-14T02:29:26.194682",
+      "time": "2026-12-15T08:34:25.738305",
       "level": "INFO",
-      "message": "[02:29:26] INFO: ESPN scoreboard ncaabw: 12 games"
+      "message": "[08:34:25] INFO: ESPN scoreboard ncaabw: 18 games"
     },
     {
-      "time": "2026-12-14T02:29:26.335879",
+      "time": "2026-12-15T08:34:25.885801",
       "level": "WARNING",
-      "message": "[02:29:26] WARNING: HTTP 404 from https://api.the-odds-api.com/v4/sports/basketball_ncaawb/odd"
+      "message": "[08:34:25] WARNING: HTTP 404 from https://api.the-odds-api.com/v4/sports/basketball_ncaawb/odd"
     },
     {
-      "time": "2026-12-14T02:29:26.952413",
+      "time": "2026-12-15T08:34:26.794537",
       "level": "INFO",
-      "message": "[02:29:26] INFO:   ncaabw: 12 predictions generated"
+      "message": "[08:34:26] INFO:   ncaabw: 18 predictions generated"
     },
     {
-      "time": "2026-12-14T02:29:27.253144",
+      "time": "2026-12-15T08:34:27.095403",
       "level": "INFO",
-      "message": "[02:29:27] INFO: [mind] Updating calibration with resolved predictions..."
+      "message": "[08:34:27] INFO: [mind] Updating calibration with resolved predictions..."
     },
     {
-      "time": "2026-12-14T02:29:27.253355",
+      "time": "2026-12-15T08:34:27.095635",
       "level": "INFO",
-      "message": "[02:29:27] INFO: [mind] Updating calibration..."
+      "message": "[08:34:27] INFO: [mind] Updating calibration..."
     },
     {
-      "time": "2026-12-14T02:29:27.253463",
+      "time": "2026-12-15T08:34:27.095771",
       "level": "INFO",
-      "message": "[02:29:27] INFO: [mind] Calibration updated: 0 new resolved predictions"
+      "message": "[08:34:27] INFO: [mind] Calibration updated: 0 new resolved predictions"
     },
     {
-      "time": "2026-12-14T02:29:27.253515",
+      "time": "2026-12-15T08:34:27.095834",
       "level": "INFO",
-      "message": "[02:29:27] INFO: [mind] Calibration updated."
+      "message": "[08:34:27] INFO: [mind] Calibration updated."
     },
     {
-      "time": "2026-12-14T02:29:27.253561",
+      "time": "2026-12-15T08:34:27.095882",
       "level": "INFO",
-      "message": "[02:29:27] INFO: Refreshing ESPN stats..."
+      "message": "[08:34:27] INFO: Refreshing ESPN stats..."
     },
     {
-      "time": "2026-12-14T02:29:28.019429",
+      "time": "2026-12-15T08:34:27.878270",
       "level": "INFO",
-      "message": "[02:29:28] INFO: ESPN stats nfl: 0 teams"
+      "message": "[08:34:27] INFO: ESPN stats nfl: 0 teams"
     },
     {
-      "time": "2026-12-14T02:29:28.315483",
+      "time": "2026-12-15T08:34:28.245642",
       "level": "INFO",
-      "message": "[02:29:28] INFO: ESPN stats nba: 0 teams"
+      "message": "[08:34:28] INFO: ESPN stats nba: 0 teams"
     },
     {
-      "time": "2026-12-14T02:29:28.664989",
+      "time": "2026-12-15T08:34:30.869306",
+      "level": "INFO",
+      "message": "[08:34:30] INFO: ESPN stats mlb: 0 teams"
+    },
+    {
+      "time": "2026-12-15T08:34:31.940682",
+      "level": "INFO",
+      "message": "[08:34:31] INFO: ESPN stats nhl: 0 teams"
+    },
+    {
+      "time": "2026-12-15T08:34:33.797488",
+      "level": "INFO",
+      "message": "[08:34:33] INFO: ESPN stats ncaaf: 0 teams"
+    },
+    {
+      "time": "2026-12-15T08:34:34.497557",
+      "level": "INFO",
+      "message": "[08:34:34] INFO: ESPN stats ncaabm: 0 teams"
+    },
+    {
+      "time": "2026-12-15T08:34:35.052538",
       "level": "WARNING",
-      "message": "[02:29:28] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/s"
+      "message": "[08:34:35] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/wom"
     },
     {
-      "time": "2026-12-14T02:29:29.518664",
+      "time": "2026-12-15T08:34:35.360159",
+      "level": "WARNING",
+      "message": "[08:34:35] WARNING: HTTP 403 from https://barttorvik.com/trank.php?year=2026&json=1"
+    },
+    {
+      "time": "2026-12-15T08:34:35.361059",
+      "level": "WARNING",
+      "message": "[08:34:35] WARNING: Barttorvik 2026: unexpected response format"
+    },
+    {
+      "time": "2026-12-15T08:34:35.361106",
       "level": "INFO",
-      "message": "[02:29:29] INFO: ESPN stats nhl: 0 teams"
-    },
-    {
-      "time": "2026-12-14T02:29:29.907847",
-      "level": "WARNING",
-      "message": "[02:29:29] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/football/colle"
-    },
-    {
-      "time": "2026-12-14T02:29:30.326133",
-      "level": "WARNING",
-      "message": "[02:29:30] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/men"
-    },
-    {
-      "time": "2026-12-14T02:29:30.674538",
-      "level": "WARNING",
-      "message": "[02:29:30] WARNING: HTTP 404 from https://site.api.espn.com/apis/site/v2/sports/basketball/wom"
-    },
-    {
-      "time": "2026-12-14T02:29:30.969347",
-      "level": "WARNING",
-      "message": "[02:29:30] WARNING: HTTP 403 from https://barttorvik.com/trank.php?year=2026&json=1"
-    },
-    {
-      "time": "2026-12-14T02:29:30.969918",
-      "level": "WARNING",
-      "message": "[02:29:30] WARNING: Barttorvik 2026: unexpected response format"
-    },
-    {
-      "time": "2026-12-14T02:29:30.969981",
-      "level": "INFO",
-      "message": "[02:29:30] INFO: Daily update complete"
+      "message": "[08:34:35] INFO: Daily update complete"
     }
   ],
   "weights": {
@@ -853,15 +883,15 @@
     "nfl": {
       "0.5": {
         "predicted": 0.5,
-        "correct": 223,
-        "total": 452
+        "correct": 230,
+        "total": 464
       }
     },
     "nba": {
       "0.5": {
         "predicted": 0.5,
-        "correct": 152,
-        "total": 264
+        "correct": 155,
+        "total": 268
       }
     },
     "mlb": {
@@ -874,29 +904,29 @@
     "nhl": {
       "0.5": {
         "predicted": 0.5,
-        "correct": 203,
-        "total": 379
+        "correct": 205,
+        "total": 381
       }
     },
     "ncaaf": {
       "0.5": {
         "predicted": 0.5,
         "correct": 296,
-        "total": 428
+        "total": 429
       }
     },
     "ncaabm": {
       "0.5": {
         "predicted": 0.5,
-        "correct": 105,
-        "total": 143
+        "correct": 106,
+        "total": 146
       }
     },
     "ncaabw": {
       "0.5": {
         "predicted": 0.5,
-        "correct": 163,
-        "total": 213
+        "correct": 173,
+        "total": 225
       }
     }
   },
@@ -256422,27 +256452,27 @@
   "predictions": {
     "nfl": [
       {
-        "id": "401873122",
-        "home": "Green Bay Packers",
-        "away": "Buffalo Bills",
-        "date": "2026-12-14",
-        "venue": "Lambeau Field",
-        "pick": "Green Bay Packers",
-        "home_prob": 0.4996832981348038,
-        "win_probability": 0.4996832981348038,
+        "id": "401873109",
+        "home": "New England Patriots",
+        "away": "Minnesota Vikings",
+        "date": "2026-12-11",
+        "venue": "Gillette Stadium",
+        "pick": "New England Patriots",
+        "home_prob": 0.4996659250736237,
+        "win_probability": 0.4996659250736237,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29968329813480377,
-        "confidence_upper": 0.6996832981348038,
-        "momentum_score": 0.5481113338470459,
+        "confidence_lower": 0.29966592507362366,
+        "confidence_upper": 0.6996659250736237,
+        "momentum_score": 0.5433309066295624,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:07.626937"
+        "generated_at": "2026-12-15T08:29:55.066762"
       },
       {
         "id": "401873119",
@@ -256451,21 +256481,21 @@
         "date": "2026-12-13",
         "venue": "Paycor Stadium",
         "pick": "Cincinnati Bengals",
-        "home_prob": 0.4999454685807228,
-        "win_probability": 0.4999454685807228,
+        "home_prob": 0.5000141282320023,
+        "win_probability": 0.5000141282320023,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2999454685807228,
-        "confidence_upper": 0.6999454685807228,
-        "momentum_score": 0.5519713002443314,
+        "confidence_lower": 0.3000141282320023,
+        "confidence_upper": 0.7000141282320023,
+        "momentum_score": 0.5502738225460052,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:07.791704"
+        "generated_at": "2026-12-15T08:29:55.251296"
       },
       {
         "id": "401873110",
@@ -256474,21 +256504,21 @@
         "date": "2026-12-13",
         "venue": "Huntington Bank Field",
         "pick": "Cleveland Browns",
-        "home_prob": 0.49930762454271316,
-        "win_probability": 0.49930762454271316,
+        "home_prob": 0.49925102231502533,
+        "win_probability": 0.49925102231502533,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29930762454271315,
-        "confidence_upper": 0.6993076245427132,
-        "momentum_score": 0.5368102663755416,
+        "confidence_lower": 0.2992510223150253,
+        "confidence_upper": 0.6992510223150253,
+        "momentum_score": 0.533846162557602,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:07.930278"
+        "generated_at": "2026-12-15T08:29:55.475712"
       },
       {
         "id": "401873117",
@@ -256497,21 +256527,21 @@
         "date": "2026-12-13",
         "venue": "Ford Field",
         "pick": "Detroit Lions",
-        "home_prob": 0.5008309396982193,
-        "win_probability": 0.5008309396982193,
+        "home_prob": 0.5004180900096893,
+        "win_probability": 0.5004180900096893,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30083093969821934,
-        "confidence_upper": 0.7008309396982193,
-        "momentum_score": 0.5563055860996247,
+        "confidence_lower": 0.3004180900096893,
+        "confidence_upper": 0.7004180900096892,
+        "momentum_score": 0.5488964116573334,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.073965"
+        "generated_at": "2026-12-15T08:29:55.661483"
       },
       {
         "id": "401873111",
@@ -256520,21 +256550,21 @@
         "date": "2026-12-13",
         "venue": "Hard Rock Stadium",
         "pick": "Miami Dolphins",
-        "home_prob": 0.501363279902935,
-        "win_probability": 0.501363279902935,
+        "home_prob": 0.5009343725442886,
+        "win_probability": 0.5009343725442886,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30136327990293504,
-        "confidence_upper": 0.701363279902935,
-        "momentum_score": 0.5550974607467651,
+        "confidence_lower": 0.3009343725442886,
+        "confidence_upper": 0.7009343725442887,
+        "momentum_score": 0.5499340188503266,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.234907"
+        "generated_at": "2026-12-15T08:29:55.855530"
       },
       {
         "id": "401873112",
@@ -256543,21 +256573,21 @@
         "date": "2026-12-13",
         "venue": "MetLife Stadium",
         "pick": "New York Jets",
-        "home_prob": 0.49927899832725525,
-        "win_probability": 0.49927899832725525,
+        "home_prob": 0.49957181247472765,
+        "win_probability": 0.49957181247472765,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29927899832725524,
-        "confidence_upper": 0.6992789983272553,
-        "momentum_score": 0.545264277458191,
+        "confidence_lower": 0.29957181247472764,
+        "confidence_upper": 0.6995718124747277,
+        "momentum_score": 0.5426517397165298,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.399961"
+        "generated_at": "2026-12-15T08:29:56.053876"
       },
       {
         "id": "401873114",
@@ -256566,21 +256596,21 @@
         "date": "2026-12-13",
         "venue": "Lincoln Financial Field",
         "pick": "Philadelphia Eagles",
-        "home_prob": 0.5008208844184876,
-        "win_probability": 0.5008208844184876,
+        "home_prob": 0.5004318173408508,
+        "win_probability": 0.5004318173408508,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3008208844184876,
-        "confidence_upper": 0.7008208844184876,
-        "momentum_score": 0.5564075601100922,
+        "confidence_lower": 0.30043181734085084,
+        "confidence_upper": 0.7004318173408508,
+        "momentum_score": 0.5542008340358734,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.558580"
+        "generated_at": "2026-12-15T08:29:56.300550"
       },
       {
         "id": "401873113",
@@ -256589,21 +256619,21 @@
         "date": "2026-12-13",
         "venue": "Northwest Stadium",
         "pick": "Washington Commanders",
-        "home_prob": 0.4996849347114563,
-        "win_probability": 0.4996849347114563,
+        "home_prob": 0.5003371824264526,
+        "win_probability": 0.5003371824264526,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2996849347114563,
-        "confidence_upper": 0.6996849347114563,
-        "momentum_score": 0.5469329512119293,
+        "confidence_lower": 0.30033718242645263,
+        "confidence_upper": 0.7003371824264526,
+        "momentum_score": 0.5538702881336213,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.709064"
+        "generated_at": "2026-12-15T08:29:56.484272"
       },
       {
         "id": "401873115",
@@ -256612,21 +256642,21 @@
         "date": "2026-12-13",
         "venue": "Bank of America Stadium",
         "pick": "Carolina Panthers",
-        "home_prob": 0.5002628563404083,
-        "win_probability": 0.5002628563404083,
+        "home_prob": 0.5001518275856972,
+        "win_probability": 0.5001518275856972,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30026285634040834,
-        "confidence_upper": 0.7002628563404083,
-        "momentum_score": 0.5446149241924286,
+        "confidence_lower": 0.3001518275856972,
+        "confidence_upper": 0.7001518275856973,
+        "momentum_score": 0.5402545416355133,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:08.887714"
+        "generated_at": "2026-12-15T08:29:56.727947"
       },
       {
         "id": "401873116",
@@ -256635,21 +256665,21 @@
         "date": "2026-12-13",
         "venue": "M&T Bank Stadium",
         "pick": "Baltimore Ravens",
-        "home_prob": 0.5002418956637382,
-        "win_probability": 0.5002418956637382,
+        "home_prob": 0.5002273723602295,
+        "win_probability": 0.5002273723602295,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3002418956637382,
-        "confidence_upper": 0.7002418956637382,
-        "momentum_score": 0.5552625048160553,
+        "confidence_lower": 0.3002273723602295,
+        "confidence_upper": 0.7002273723602295,
+        "momentum_score": 0.5562819862365722,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.029852"
+        "generated_at": "2026-12-15T08:29:56.940981"
       },
       {
         "id": "401873118",
@@ -256658,21 +256688,21 @@
         "date": "2026-12-13",
         "venue": "Allegiant Stadium",
         "pick": "Las Vegas Raiders",
-        "home_prob": 0.4993857608318329,
-        "win_probability": 0.4993857608318329,
+        "home_prob": 0.49946522989273073,
+        "win_probability": 0.49946522989273073,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2993857608318329,
-        "confidence_upper": 0.6993857608318329,
-        "momentum_score": 0.5404226303100585,
+        "confidence_lower": 0.2994652298927307,
+        "confidence_upper": 0.6994652298927307,
+        "momentum_score": 0.5446414124965667,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.169300"
+        "generated_at": "2026-12-15T08:29:57.283982"
       },
       {
         "id": "401873120",
@@ -256681,21 +256711,21 @@
         "date": "2026-12-13",
         "venue": "Levi's Stadium",
         "pick": "San Francisco 49ers",
-        "home_prob": 0.4592173462867737,
-        "win_probability": 0.4592173462867737,
+        "home_prob": 0.4594701896548271,
+        "win_probability": 0.4594701896548271,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2592173462867737,
-        "confidence_upper": 0.6592173462867736,
-        "momentum_score": 0.5366844511032105,
+        "confidence_lower": 0.2594701896548271,
+        "confidence_upper": 0.6594701896548272,
+        "momentum_score": 0.5443404871225357,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.309431"
+        "generated_at": "2026-12-15T08:29:57.531147"
       },
       {
         "id": "401873121",
@@ -256704,44 +256734,44 @@
         "date": "2026-12-13",
         "venue": "Lumen Field",
         "pick": "Seattle Seahawks",
-        "home_prob": 0.5013054476857185,
-        "win_probability": 0.5013054476857185,
+        "home_prob": 0.5007266778349877,
+        "win_probability": 0.5007266778349877,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3013054476857185,
-        "confidence_upper": 0.7013054476857186,
-        "momentum_score": 0.5504576873779297,
+        "confidence_lower": 0.3007266778349877,
+        "confidence_upper": 0.7007266778349877,
+        "momentum_score": 0.5496651113033295,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.449928"
+        "generated_at": "2026-12-15T08:29:57.754067"
       },
       {
-        "id": "401873109",
-        "home": "New England Patriots",
-        "away": "Minnesota Vikings",
-        "date": "2026-12-11",
-        "venue": "Gillette Stadium",
-        "pick": "New England Patriots",
-        "home_prob": 0.4999131017923355,
-        "win_probability": 0.4999131017923355,
+        "id": "401873122",
+        "home": "Green Bay Packers",
+        "away": "Buffalo Bills",
+        "date": "2026-12-14",
+        "venue": "Lambeau Field",
+        "pick": "Green Bay Packers",
+        "home_prob": 0.49996282415390014,
+        "win_probability": 0.49996282415390014,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2999131017923355,
-        "confidence_upper": 0.6999131017923355,
-        "momentum_score": 0.5461662530899047,
+        "confidence_lower": 0.29996282415390013,
+        "confidence_upper": 0.6999628241539002,
+        "momentum_score": 0.5548389101028443,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.612950"
+        "generated_at": "2026-12-15T08:29:58.009496"
       },
       {
         "id": "401873123",
@@ -256750,161 +256780,276 @@
         "date": "2026-12-15",
         "venue": "EverBank Stadium",
         "pick": "Jacksonville Jaguars",
-        "home_prob": 0.4999520065546036,
-        "win_probability": 0.4999520065546036,
+        "home_prob": 0.49951417788267133,
+        "win_probability": 0.49951417788267133,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2999520065546036,
-        "confidence_upper": 0.6999520065546037,
-        "momentum_score": 0.5418904006481171,
+        "confidence_lower": 0.2995141778826713,
+        "confidence_upper": 0.6995141778826713,
+        "momentum_score": 0.5360050159692764,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:09.762563"
+        "generated_at": "2026-12-15T08:29:58.215984"
       }
     ],
     "nba": [
       {
-        "id": "401910098",
-        "home": "Brooklyn Nets",
-        "away": "Boston Celtics",
-        "date": "2026-12-13",
-        "venue": "Barclays Center",
-        "pick": "Brooklyn Nets",
-        "home_prob": 0.5000113125383854,
-        "win_probability": 0.5000113125383854,
-        "raw_win_probability": 0.5,
-        "pick_prob": 0.5,
-        "confidence": "coinflip",
-        "confidence_lower": 0.30001131253838537,
-        "confidence_upper": 0.7000113125383853,
-        "momentum_score": 0.5365441155433655,
-        "is_guess": false,
-        "signals": [
-          "xgboost"
-        ],
-        "cal_note": " (actual 58% - historically higher)",
-        "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.255558"
-      },
-      {
-        "id": "401910099",
-        "home": "Oklahoma City Thunder",
+        "id": "401910104",
+        "home": "Charlotte Hornets",
         "away": "Toronto Raptors",
-        "date": "2026-12-13",
-        "venue": "Paycom Center",
-        "pick": "Oklahoma City Thunder",
-        "home_prob": 0.5007053812205792,
-        "win_probability": 0.5007053812205792,
+        "date": "2026-12-15",
+        "venue": "Spectrum Center",
+        "pick": "Charlotte Hornets",
+        "home_prob": 0.4995042321801186,
+        "win_probability": 0.4995042321801186,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30070538122057916,
-        "confidence_upper": 0.7007053812205792,
-        "momentum_score": 0.5409511554241181,
+        "confidence_lower": 0.29950423218011857,
+        "confidence_upper": 0.6995042321801186,
+        "momentum_score": 0.5318273609876633,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 58% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.307756"
+        "generated_at": "2026-12-15T08:29:58.787318"
       },
       {
-        "id": "401910100",
-        "home": "Indiana Pacers",
-        "away": "Detroit Pistons",
-        "date": "2026-12-13",
-        "venue": "Gainbridge Fieldhouse",
-        "pick": "Indiana Pacers",
-        "home_prob": 0.4997647130310535,
-        "win_probability": 0.4997647130310535,
+        "id": "401910105",
+        "home": "Detroit Pistons",
+        "away": "Brooklyn Nets",
+        "date": "2026-12-15",
+        "venue": "Little Caesars Arena",
+        "pick": "Detroit Pistons",
+        "home_prob": 0.5002475551784039,
+        "win_probability": 0.5002475551784039,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2997647130310535,
-        "confidence_upper": 0.6997647130310536,
-        "momentum_score": 0.5356012976169586,
+        "confidence_lower": 0.3002475551784039,
+        "confidence_upper": 0.700247555178404,
+        "momentum_score": 0.5356421053409577,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 58% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.360048"
+        "generated_at": "2026-12-15T08:29:58.841542"
       },
       {
-        "id": "401910101",
+        "id": "401910106",
+        "home": "Orlando Magic",
+        "away": "Philadelphia 76ers",
+        "date": "2026-12-15",
+        "venue": "Kia Center",
+        "pick": "Orlando Magic",
+        "home_prob": 0.5005934980750084,
+        "win_probability": 0.5005934980750084,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3005934980750084,
+        "confidence_upper": 0.7005934980750084,
+        "momentum_score": 0.5394000232219696,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:58.895233"
+      },
+      {
+        "id": "401910107",
+        "home": "Boston Celtics",
+        "away": "Washington Wizards",
+        "date": "2026-12-15",
+        "venue": "TD Garden",
+        "pick": "Boston Celtics",
+        "home_prob": 0.5002530015647412,
+        "win_probability": 0.5002530015647412,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30025300156474116,
+        "confidence_upper": 0.7002530015647412,
+        "momentum_score": 0.5393770337104797,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:58.949698"
+      },
+      {
+        "id": "401910108",
         "home": "Chicago Bulls",
-        "away": "Houston Rockets",
-        "date": "2026-12-13",
+        "away": "Miami Heat",
+        "date": "2026-12-15",
         "venue": "United Center",
         "pick": "Chicago Bulls",
-        "home_prob": 0.5001822050869464,
-        "win_probability": 0.5001822050869464,
+        "home_prob": 0.5006871423065662,
+        "win_probability": 0.5006871423065662,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30018220508694643,
-        "confidence_upper": 0.7001822050869464,
-        "momentum_score": 0.5375195437669754,
+        "confidence_lower": 0.3006871423065662,
+        "confidence_upper": 0.7006871423065661,
+        "momentum_score": 0.5408885669708252,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 58% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.413789"
+        "generated_at": "2026-12-15T08:29:59.005941"
       },
       {
-        "id": "401910102",
-        "home": "San Antonio Spurs",
-        "away": "LA Clippers",
-        "date": "2026-12-14",
-        "venue": "Frost Bank Center",
-        "pick": "San Antonio Spurs",
-        "home_prob": 0.5000812243163586,
-        "win_probability": 0.5000812243163586,
+        "id": "401910109",
+        "home": "Dallas Mavericks",
+        "away": "Milwaukee Bucks",
+        "date": "2026-12-15",
+        "venue": "American Airlines Center",
+        "pick": "Dallas Mavericks",
+        "home_prob": 0.5004355415523052,
+        "win_probability": 0.5004355415523052,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3000812243163586,
-        "confidence_upper": 0.7000812243163586,
-        "momentum_score": 0.5370969313383103,
+        "confidence_lower": 0.3004355415523052,
+        "confidence_upper": 0.7004355415523051,
+        "momentum_score": 0.5415594047307968,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 58% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.467164"
+        "generated_at": "2026-12-15T08:29:59.060925"
       },
       {
-        "id": "401910103",
-        "home": "Sacramento Kings",
+        "id": "401910110",
+        "home": "Memphis Grizzlies",
+        "away": "Golden State Warriors",
+        "date": "2026-12-15",
+        "venue": "FedExForum",
+        "pick": "Memphis Grizzlies",
+        "home_prob": 0.5001917504251003,
+        "win_probability": 0.5001917504251003,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3001917504251003,
+        "confidence_upper": 0.7001917504251003,
+        "momentum_score": 0.542151221036911,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:59.108808"
+      },
+      {
+        "id": "401910111",
+        "home": "Houston Rockets",
+        "away": "New York Knicks",
+        "date": "2026-12-15",
+        "venue": "Toyota Center (Houston)",
+        "pick": "Houston Rockets",
+        "home_prob": 0.500174459028244,
+        "win_probability": 0.500174459028244,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30017445902824397,
+        "confidence_upper": 0.7001744590282439,
+        "momentum_score": 0.5394957160949707,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:59.164068"
+      },
+      {
+        "id": "401910112",
+        "home": "Phoenix Suns",
+        "away": "Atlanta Hawks",
+        "date": "2026-12-15",
+        "venue": "Mortgage Matchup Center",
+        "pick": "Phoenix Suns",
+        "home_prob": 0.4998787826061249,
+        "win_probability": 0.4998787826061249,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2998787826061249,
+        "confidence_upper": 0.6998787826061249,
+        "momentum_score": 0.5396628630161285,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:59.219320"
+      },
+      {
+        "id": "401910113",
+        "home": "Utah Jazz",
+        "away": "Minnesota Timberwolves",
+        "date": "2026-12-15",
+        "venue": "Delta Center",
+        "pick": "Utah Jazz",
+        "home_prob": 0.4987931972384453,
+        "win_probability": 0.4987931972384453,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2987931972384453,
+        "confidence_upper": 0.6987931972384454,
+        "momentum_score": 0.5219167733192444,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 58% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:29:59.282103"
+      },
+      {
+        "id": "401910114",
+        "home": "Los Angeles Lakers",
         "away": "New Orleans Pelicans",
-        "date": "2026-12-14",
-        "venue": "Golden 1 Center",
-        "pick": "Sacramento Kings",
-        "home_prob": 0.49974812217354775,
-        "win_probability": 0.49974812217354775,
+        "date": "2026-12-15",
+        "venue": "crypto.com Arena",
+        "pick": "Los Angeles Lakers",
+        "home_prob": 0.5001730539262295,
+        "win_probability": 0.5001730539262295,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29974812217354774,
-        "confidence_upper": 0.6997481221735478,
-        "momentum_score": 0.5382110500335693,
+        "confidence_lower": 0.30017305392622945,
+        "confidence_upper": 0.7001730539262294,
+        "momentum_score": 0.5352107858657837,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 58% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:10.519606"
+        "generated_at": "2026-12-15T08:29:59.339863"
       }
     ],
     "mlb": [
@@ -256934,122 +257079,122 @@
     ],
     "nhl": [
       {
-        "id": "401892922",
-        "home": "Carolina Hurricanes",
-        "away": "Boston Bruins",
-        "date": "2026-12-13",
-        "venue": "Lenovo Center",
-        "pick": "Carolina Hurricanes",
-        "home_prob": 0.5004248765051365,
-        "win_probability": 0.5004248765051365,
-        "raw_win_probability": 0.5,
-        "pick_prob": 0.5,
-        "confidence": "coinflip",
-        "confidence_lower": 0.30042487650513644,
-        "confidence_upper": 0.7004248765051364,
-        "momentum_score": 0.43370639622211454,
-        "is_guess": false,
-        "signals": [
-          "xgboost"
-        ],
-        "cal_note": "",
-        "status": "pending",
-        "generated_at": "2026-12-14T02:27:11.095949"
-      },
-      {
-        "id": "401892923",
-        "home": "New York Rangers",
-        "away": "Columbus Blue Jackets",
-        "date": "2026-12-13",
-        "venue": "Madison Square Garden",
-        "pick": "New York Rangers",
-        "home_prob": 0.5002620364964009,
-        "win_probability": 0.5002620364964009,
-        "raw_win_probability": 0.5,
-        "pick_prob": 0.5,
-        "confidence": "coinflip",
-        "confidence_lower": 0.3002620364964009,
-        "confidence_upper": 0.700262036496401,
-        "momentum_score": 0.43481945991516113,
-        "is_guess": false,
-        "signals": [
-          "xgboost"
-        ],
-        "cal_note": "",
-        "status": "pending",
-        "generated_at": "2026-12-14T02:27:11.141188"
-      },
-      {
-        "id": "401892924",
-        "home": "Toronto Maple Leafs",
-        "away": "Anaheim Ducks",
+        "id": "401892926",
+        "home": "Ottawa Senators",
+        "away": "Buffalo Sabres",
         "date": "2026-12-14",
-        "venue": "Scotiabank Arena",
-        "pick": "Toronto Maple Leafs",
-        "home_prob": 0.5006192840754986,
-        "win_probability": 0.5006192840754986,
+        "venue": "Canadian Tire Centre",
+        "pick": "Ottawa Senators",
+        "home_prob": 0.4997537872552872,
+        "win_probability": 0.4997537872552872,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3006192840754986,
-        "confidence_upper": 0.7006192840754986,
-        "momentum_score": 0.43601270020008087,
+        "confidence_lower": 0.2997537872552872,
+        "confidence_upper": 0.6997537872552873,
+        "momentum_score": 0.4322827708721161,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:11.194408"
+        "generated_at": "2026-12-15T08:30:00.063859"
       },
       {
-        "id": "401892925",
-        "home": "St. Louis Blues",
-        "away": "Tampa Bay Lightning",
-        "date": "2026-12-14",
-        "venue": "Enterprise Center",
-        "pick": "St. Louis Blues",
-        "home_prob": 0.49936329805254936,
-        "win_probability": 0.49936329805254936,
+        "id": "401892927",
+        "home": "Philadelphia Flyers",
+        "away": "Florida Panthers",
+        "date": "2026-12-15",
+        "venue": "Xfinity Mobile Arena",
+        "pick": "Philadelphia Flyers",
+        "home_prob": 0.5002135130643844,
+        "win_probability": 0.5002135130643844,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29936329805254935,
-        "confidence_upper": 0.6993632980525494,
-        "momentum_score": 0.42937363505363463,
+        "confidence_lower": 0.30021351306438443,
+        "confidence_upper": 0.7002135130643845,
+        "momentum_score": 0.423422754406929,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": "",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:11.251234"
+        "generated_at": "2026-12-15T08:30:00.119599"
+      },
+      {
+        "id": "401892928",
+        "home": "Montreal Canadiens",
+        "away": "Edmonton Oilers",
+        "date": "2026-12-15",
+        "venue": "Bell Centre",
+        "pick": "Montreal Canadiens",
+        "home_prob": 0.49988428677916524,
+        "win_probability": 0.49988428677916524,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.29988428677916523,
+        "confidence_upper": 0.6998842867791653,
+        "momentum_score": 0.42892190992832185,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": "",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:30:00.173854"
+      },
+      {
+        "id": "401892929",
+        "home": "Colorado Avalanche",
+        "away": "Utah Mammoth",
+        "date": "2026-12-15",
+        "venue": "Ball Arena",
+        "pick": "Colorado Avalanche",
+        "home_prob": 0.49527115244865416,
+        "win_probability": 0.49527115244865416,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.29527115244865415,
+        "confidence_upper": 0.6952711524486541,
+        "momentum_score": 0.4324450349807739,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": "",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:30:00.208396"
+      },
+      {
+        "id": "401892930",
+        "home": "San Jose Sharks",
+        "away": "Vancouver Canucks",
+        "date": "2026-12-15",
+        "venue": "SAP Center at San Jose",
+        "pick": "San Jose Sharks",
+        "home_prob": 0.5007989543259144,
+        "win_probability": 0.5007989543259144,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30079895432591436,
+        "confidence_upper": 0.7007989543259143,
+        "momentum_score": 0.42836049914360047,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": "",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:30:00.263938"
       }
     ],
     "ncaaf": [
-      {
-        "id": "401874421",
-        "home": "South Carolina State Bulldogs",
-        "away": "Prairie View A&M Panthers",
-        "date": "2026-12-12",
-        "venue": "Mercedes-Benz Stadium",
-        "pick": "South Carolina State Bulldogs",
-        "home_prob": 0.5,
-        "win_probability": 0.5,
-        "raw_win_probability": 0.5,
-        "pick_prob": 0.5,
-        "confidence": "coinflip",
-        "confidence_lower": 0.3,
-        "confidence_upper": 0.7,
-        "momentum_score": 0.5,
-        "is_guess": false,
-        "signals": [
-          "xgboost"
-        ],
-        "cal_note": " (actual 69% - historically higher)",
-        "status": "pending",
-        "generated_at": "2026-12-14T02:27:11.802461"
-      },
       {
         "id": "401874403",
         "home": "Tulsa Golden Hurricane",
@@ -257071,7 +257216,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.221124"
+        "generated_at": "2026-12-15T08:30:01.174921"
       },
       {
         "id": "401874404",
@@ -257094,7 +257239,30 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.359116"
+        "generated_at": "2026-12-15T08:30:01.380635"
+      },
+      {
+        "id": "401874421",
+        "home": "South Carolina State Bulldogs",
+        "away": "Prairie View A&M Panthers",
+        "date": "2026-12-12",
+        "venue": "Mercedes-Benz Stadium",
+        "pick": "South Carolina State Bulldogs",
+        "home_prob": 0.5,
+        "win_probability": 0.5,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3,
+        "confidence_upper": 0.7,
+        "momentum_score": 0.5,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 69% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:30:43.743533"
       },
       {
         "id": "401932016",
@@ -257117,7 +257285,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.510125"
+        "generated_at": "2026-12-15T08:30:43.957840"
       },
       {
         "id": "401874405",
@@ -257140,7 +257308,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.667164"
+        "generated_at": "2026-12-15T08:30:44.162810"
       },
       {
         "id": "401874406",
@@ -257163,7 +257331,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.765681"
+        "generated_at": "2026-12-15T08:31:26.559930"
       },
       {
         "id": "401874295",
@@ -257186,7 +257354,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:12.943007"
+        "generated_at": "2026-12-15T08:31:26.665154"
       },
       {
         "id": "401874296",
@@ -257209,7 +257377,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:13.039501"
+        "generated_at": "2026-12-15T08:32:09.020654"
       },
       {
         "id": "401874297",
@@ -257232,7 +257400,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:13.218967"
+        "generated_at": "2026-12-15T08:32:09.210458"
       },
       {
         "id": "401935634",
@@ -257255,7 +257423,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:13.384111"
+        "generated_at": "2026-12-15T08:32:09.424694"
       },
       {
         "id": "401874298",
@@ -257278,7 +257446,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:55.577374"
+        "generated_at": "2026-12-15T08:32:09.630286"
       },
       {
         "id": "401935635",
@@ -257301,7 +257469,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:55.761248"
+        "generated_at": "2026-12-15T08:32:09.844062"
       },
       {
         "id": "401874407",
@@ -257324,7 +257492,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:55.923423"
+        "generated_at": "2026-12-15T08:32:10.056790"
       },
       {
         "id": "401874408",
@@ -257347,7 +257515,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:56.084169"
+        "generated_at": "2026-12-15T08:32:10.283104"
       },
       {
         "id": "401874409",
@@ -257370,7 +257538,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:56.263268"
+        "generated_at": "2026-12-15T08:32:10.475356"
       },
       {
         "id": "401874410",
@@ -257393,7 +257561,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:56.433924"
+        "generated_at": "2026-12-15T08:32:10.690188"
       },
       {
         "id": "401874411",
@@ -257416,7 +257584,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:27:56.529460"
+        "generated_at": "2026-12-15T08:32:10.857344"
       },
       {
         "id": "401874412",
@@ -257439,7 +257607,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:38.781272"
+        "generated_at": "2026-12-15T08:32:10.998099"
       },
       {
         "id": "401874413",
@@ -257462,7 +257630,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:38.966684"
+        "generated_at": "2026-12-15T08:32:11.232494"
       },
       {
         "id": "401915245",
@@ -257485,7 +257653,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:39.128604"
+        "generated_at": "2026-12-15T08:32:11.455431"
       },
       {
         "id": "401874414",
@@ -257508,7 +257676,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:39.205065"
+        "generated_at": "2026-12-15T08:32:11.659435"
       },
       {
         "id": "401874415",
@@ -257531,7 +257699,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:39.390048"
+        "generated_at": "2026-12-15T08:32:11.882982"
       },
       {
         "id": "401874416",
@@ -257554,7 +257722,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:28:39.571651"
+        "generated_at": "2026-12-15T08:32:12.103417"
       },
       {
         "id": "401874417",
@@ -257577,7 +257745,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:21.786071"
+        "generated_at": "2026-12-15T08:32:12.291031"
       },
       {
         "id": "401874418",
@@ -257600,7 +257768,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:21.911810"
+        "generated_at": "2026-12-15T08:32:12.458391"
       },
       {
         "id": "401874419",
@@ -257623,7 +257791,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.030242"
+        "generated_at": "2026-12-15T08:32:12.632820"
       },
       {
         "id": "401874420",
@@ -257646,7 +257814,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.218292"
+        "generated_at": "2026-12-15T08:32:12.865232"
       },
       {
         "id": "401874422",
@@ -257669,7 +257837,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.383780"
+        "generated_at": "2026-12-15T08:32:13.076835"
       },
       {
         "id": "401874423",
@@ -257692,7 +257860,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.545989"
+        "generated_at": "2026-12-15T08:32:13.296362"
       },
       {
         "id": "401915453",
@@ -257715,7 +257883,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.619698"
+        "generated_at": "2026-12-15T08:32:13.406350"
       },
       {
         "id": "401874424",
@@ -257738,7 +257906,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.780152"
+        "generated_at": "2026-12-15T08:32:13.626133"
       },
       {
         "id": "401874425",
@@ -257761,7 +257929,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:22.942376"
+        "generated_at": "2026-12-15T08:32:13.802874"
       },
       {
         "id": "401874426",
@@ -257784,7 +257952,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.028590"
+        "generated_at": "2026-12-15T08:32:13.962551"
       },
       {
         "id": "401874427",
@@ -257807,7 +257975,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.151507"
+        "generated_at": "2026-12-15T08:32:14.172900"
       },
       {
         "id": "401874428",
@@ -257830,7 +257998,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.266781"
+        "generated_at": "2026-12-15T08:32:14.350748"
       },
       {
         "id": "401874299",
@@ -257853,7 +258021,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.383734"
+        "generated_at": "2026-12-15T08:32:14.524904"
       },
       {
         "id": "401874429",
@@ -257876,7 +258044,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.505617"
+        "generated_at": "2026-12-15T08:32:14.652798"
       },
       {
         "id": "401874396",
@@ -257899,7 +258067,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.664648"
+        "generated_at": "2026-12-15T08:32:14.880566"
       },
       {
         "id": "401874430",
@@ -257922,7 +258090,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.768023"
+        "generated_at": "2026-12-15T08:32:15.057410"
       },
       {
         "id": "401874431",
@@ -257945,7 +258113,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:23.936147"
+        "generated_at": "2026-12-15T08:32:15.297636"
       },
       {
         "id": "401874320",
@@ -257968,7 +258136,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.035756"
+        "generated_at": "2026-12-15T08:32:15.428432"
       },
       {
         "id": "401874342",
@@ -257991,7 +258159,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.134703"
+        "generated_at": "2026-12-15T08:32:15.617012"
       },
       {
         "id": "401874321",
@@ -258014,7 +258182,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.257835"
+        "generated_at": "2026-12-15T08:32:15.764762"
       },
       {
         "id": "401874432",
@@ -258037,7 +258205,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.332116"
+        "generated_at": "2026-12-15T08:32:15.894832"
       },
       {
         "id": "401874433",
@@ -258060,7 +258228,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.499159"
+        "generated_at": "2026-12-15T08:32:16.087297"
       },
       {
         "id": "401923399",
@@ -258083,7 +258251,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.658213"
+        "generated_at": "2026-12-15T08:32:16.313419"
       },
       {
         "id": "401874395",
@@ -258106,7 +258274,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.819052"
+        "generated_at": "2026-12-15T08:32:16.554757"
       },
       {
         "id": "401874300",
@@ -258129,7 +258297,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:24.922621"
+        "generated_at": "2026-12-15T08:32:58.878422"
       },
       {
         "id": "401874301",
@@ -258152,7 +258320,7 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.019369"
+        "generated_at": "2026-12-15T08:33:41.383263"
       },
       {
         "id": "401874322",
@@ -258175,379 +258343,793 @@
         ],
         "cal_note": " (actual 69% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.151620"
+        "generated_at": "2026-12-15T08:34:23.806284"
       }
     ],
     "ncaabm": [
       {
-        "id": "401921890",
-        "home": "Washington Huskies",
-        "away": "UCLA Bruins",
+        "id": "401922235",
+        "home": "Sacred Heart Pioneers",
+        "away": "Queens University Royals",
         "date": "2026-12-14",
-        "venue": "Alaska Airlines Arena",
-        "pick": "Washington Huskies",
-        "home_prob": 0.4978112703323364,
-        "win_probability": 0.4978112703323364,
+        "venue": "William H. Pitt Center",
+        "pick": "Sacred Heart Pioneers",
+        "home_prob": 0.5000250314712524,
+        "win_probability": 0.5000250314712524,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2978112703323364,
-        "confidence_upper": 0.6978112703323365,
-        "momentum_score": 0.6704916954040527,
+        "confidence_lower": 0.3000250314712524,
+        "confidence_upper": 0.7000250314712524,
+        "momentum_score": 0.6801290202140808,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 73% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.700461"
+        "generated_at": "2026-12-15T08:34:24.528919"
       },
       {
-        "id": "401921705",
-        "home": "Houston Cougars",
-        "away": "LSU Tigers",
-        "date": "2026-12-13",
-        "venue": "Toyota Center (Houston)",
-        "pick": "Houston Cougars",
-        "home_prob": 0.5008321515083313,
-        "win_probability": 0.5008321515083313,
+        "id": "401927869",
+        "home": "Northern Arizona Lumberjacks",
+        "away": "Justice Lions",
+        "date": "2026-12-14",
+        "venue": "Rolle Activity Center",
+        "pick": "Northern Arizona Lumberjacks",
+        "home_prob": 0.5149747092247009,
+        "win_probability": 0.5149747092247009,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30083215150833126,
-        "confidence_upper": 0.7008321515083313,
-        "momentum_score": 0.6917025232315064,
+        "confidence_lower": 0.3149747092247009,
+        "confidence_upper": 0.714974709224701,
+        "momentum_score": 0.6871838653087616,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 73% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.744079"
+        "generated_at": "2026-12-15T08:34:24.563498"
       },
       {
-        "id": "401921136",
-        "home": "Texas Tech Red Raiders",
-        "away": "USC Trojans",
-        "date": "2026-12-13",
-        "venue": "Ariat Arena",
-        "pick": "Texas Tech Red Raiders",
-        "home_prob": 0.5000964061737061,
-        "win_probability": 0.5000964061737061,
+        "id": "401919833",
+        "home": "Mercyhurst Lakers",
+        "away": "Mount Aloysius Mounties",
+        "date": "2026-12-14",
+        "venue": "Mercyhurst Athletic Center",
+        "pick": "Mercyhurst Lakers",
+        "home_prob": 0.497354905796051,
+        "win_probability": 0.497354905796051,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3000964061737061,
-        "confidence_upper": 0.700096406173706,
-        "momentum_score": 0.6901185202598572,
+        "confidence_lower": 0.297354905796051,
+        "confidence_upper": 0.6973549057960511,
+        "momentum_score": 0.6757905161380768,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 73% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.796219"
+        "generated_at": "2026-12-15T08:34:24.615979"
       },
       {
-        "id": "401920432",
-        "home": "Virginia Cavaliers",
-        "away": "Western Carolina Catamounts",
-        "date": "2026-12-13",
-        "venue": "John Paul Jones Arena",
-        "pick": "Virginia Cavaliers",
-        "home_prob": 0.5008513410568237,
-        "win_probability": 0.5008513410568237,
+        "id": "401926860",
+        "home": "Howard Bison",
+        "away": "Towson Tigers",
+        "date": "2026-12-15",
+        "venue": "Burr Gymnasium",
+        "pick": "Howard Bison",
+        "home_prob": 0.5001124381065368,
+        "win_probability": 0.5001124381065368,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3008513410568237,
-        "confidence_upper": 0.7008513410568238,
-        "momentum_score": 0.6938698542118072,
+        "confidence_lower": 0.3001124381065368,
+        "confidence_upper": 0.7001124381065369,
+        "momentum_score": 0.6863798320293426,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 73% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:25.848040"
+        "generated_at": "2026-12-15T08:34:24.669236"
+      },
+      {
+        "id": "401926737",
+        "home": "UT Martin Skyhawks",
+        "away": "Northwestern State Demons",
+        "date": "2026-12-15",
+        "venue": "Kathleen and Tom Elam Center",
+        "pick": "UT Martin Skyhawks",
+        "home_prob": 0.5000821378707886,
+        "win_probability": 0.5000821378707886,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3000821378707886,
+        "confidence_upper": 0.7000821378707887,
+        "momentum_score": 0.6788573324680328,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.719793"
+      },
+      {
+        "id": "401921750",
+        "home": "Cincinnati Bearcats",
+        "away": "Stetson Hatters",
+        "date": "2026-12-15",
+        "venue": "Fifth Third Arena (OH)",
+        "pick": "Cincinnati Bearcats",
+        "home_prob": 0.4995864741325378,
+        "win_probability": 0.4995864741325378,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2995864741325378,
+        "confidence_upper": 0.6995864741325378,
+        "momentum_score": 0.6754235351085662,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.772630"
+      },
+      {
+        "id": "401920764",
+        "home": "Belmont Bruins",
+        "away": "Charleston Cougars",
+        "date": "2026-12-15",
+        "venue": "Curb Event Center Arena",
+        "pick": "Belmont Bruins",
+        "home_prob": 0.500173734664917,
+        "win_probability": 0.500173734664917,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.300173734664917,
+        "confidence_upper": 0.7001737346649171,
+        "momentum_score": 0.690528050661087,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.826218"
+      },
+      {
+        "id": "401919036",
+        "home": "Wichita State Shockers",
+        "away": "Cameron Aggies",
+        "date": "2026-12-15",
+        "venue": "Charles Koch Arena",
+        "pick": "Wichita State Shockers",
+        "home_prob": 0.4992671365737915,
+        "win_probability": 0.4992671365737915,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2992671365737915,
+        "confidence_upper": 0.6992671365737915,
+        "momentum_score": 0.6831122183799744,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.880114"
+      },
+      {
+        "id": "401929443",
+        "home": "Southern Miss Golden Eagles",
+        "away": "Tuskegee Golden Tigers",
+        "date": "2026-12-15",
+        "venue": "Reed Green Coliseum",
+        "pick": "Southern Miss Golden Eagles",
+        "home_prob": 0.4991301992416382,
+        "win_probability": 0.4991301992416382,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2991301992416382,
+        "confidence_upper": 0.6991301992416382,
+        "momentum_score": 0.6787944436073303,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.933233"
+      },
+      {
+        "id": "401929435",
+        "home": "South Dakota State Jackrabbits",
+        "away": "Buena Vista Beavers",
+        "date": "2026-12-15",
+        "venue": "First Bank & Trust Arena",
+        "pick": "South Dakota State Jackrabbits",
+        "home_prob": 0.4980474917411804,
+        "win_probability": 0.4980474917411804,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2980474917411804,
+        "confidence_upper": 0.6980474917411804,
+        "momentum_score": 0.6848484218120575,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:24.985307"
+      },
+      {
+        "id": "401924924",
+        "home": "Wyoming Cowboys",
+        "away": "Winthrop Eagles",
+        "date": "2026-12-15",
+        "venue": "Arena-Auditorium",
+        "pick": "Wyoming Cowboys",
+        "home_prob": 0.49932953300476074,
+        "win_probability": 0.49932953300476074,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.29932953300476073,
+        "confidence_upper": 0.6993295330047608,
+        "momentum_score": 0.679158775806427,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.038401"
+      },
+      {
+        "id": "401925945",
+        "home": "Utah Tech Trailblazers",
+        "away": "Denver Pioneers",
+        "date": "2026-12-15",
+        "venue": "Burns Arena",
+        "pick": "Utah Tech Trailblazers",
+        "home_prob": 0.500161416721344,
+        "win_probability": 0.500161416721344,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30016141672134394,
+        "confidence_upper": 0.7001614167213439,
+        "momentum_score": 0.6948074877262116,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.095378"
+      },
+      {
+        "id": "401917573",
+        "home": "McNeese Cowboys",
+        "away": "Santa Clara Broncos",
+        "date": "2026-12-15",
+        "venue": "Lee's Family Forum",
+        "pick": "McNeese Cowboys",
+        "home_prob": 0.5007219429969788,
+        "win_probability": 0.5007219429969788,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3007219429969788,
+        "confidence_upper": 0.7007219429969789,
+        "momentum_score": 0.6966902160644531,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.156768"
+      },
+      {
+        "id": "401911527",
+        "home": "UC Davis Aggies",
+        "away": "California Baptist Lancers",
+        "date": "2026-12-15",
+        "venue": "University Credit Union Center",
+        "pick": "UC Davis Aggies",
+        "home_prob": 0.49999694690704344,
+        "win_probability": 0.49999694690704344,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2999969469070434,
+        "confidence_upper": 0.6999969469070435,
+        "momentum_score": 0.6912325716018677,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.213778"
+      },
+      {
+        "id": "401921737",
+        "home": "Oregon State Beavers",
+        "away": "Arizona State Sun Devils",
+        "date": "2026-12-15",
+        "venue": "Gill Coliseum",
+        "pick": "Oregon State Beavers",
+        "home_prob": 0.5020806946754456,
+        "win_probability": 0.5020806946754456,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30208069467544557,
+        "confidence_upper": 0.7020806946754456,
+        "momentum_score": 0.6957051694393158,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.267097"
+      },
+      {
+        "id": "401921730",
+        "home": "Stanford Cardinal",
+        "away": "Northern Colorado Bears",
+        "date": "2026-12-15",
+        "venue": "Maples Pavilion",
+        "pick": "Stanford Cardinal",
+        "home_prob": 0.49933890428543093,
+        "win_probability": 0.49933890428543093,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2993389042854309,
+        "confidence_upper": 0.699338904285431,
+        "momentum_score": 0.6852656650543213,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 73% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:25.319258"
       }
     ],
     "ncaabw": [
       {
-        "id": "401918847",
-        "home": "Texas Longhorns",
-        "away": "UT Rio Grande Valley Vaqueros",
-        "date": "2026-12-13",
-        "venue": "Moody Center",
-        "pick": "Texas Longhorns",
-        "home_prob": 0.5002386531829834,
-        "win_probability": 0.5002386531829834,
+        "id": "401912984",
+        "home": "Georgia Lady Bulldogs",
+        "away": "South Carolina State Lady Bulldogs",
+        "date": "2026-12-14",
+        "venue": "Stegeman Coliseum",
+        "pick": "Georgia Lady Bulldogs",
+        "home_prob": 0.500582717514038,
+        "win_probability": 0.500582717514038,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30023865318298343,
-        "confidence_upper": 0.7002386531829834,
-        "momentum_score": 0.804606466293335,
+        "confidence_lower": 0.30058271751403803,
+        "confidence_upper": 0.700582717514038,
+        "momentum_score": 0.7976350271701813,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.379618"
+        "generated_at": "2026-12-15T08:34:25.930672"
       },
       {
-        "id": "401927110",
-        "home": "USC Trojans",
-        "away": "Youngstown State Penguins",
-        "date": "2026-12-13",
-        "venue": "Galen Center",
-        "pick": "USC Trojans",
-        "home_prob": 0.5023709510803223,
-        "win_probability": 0.5023709510803223,
+        "id": "401920012",
+        "home": "Southern Illinois Salukis",
+        "away": "Ohio Bobcats",
+        "date": "2026-12-14",
+        "venue": "Banterra Center",
+        "pick": "Southern Illinois Salukis",
+        "home_prob": 0.5000388694763184,
+        "win_probability": 0.5000388694763184,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.30237095108032225,
-        "confidence_upper": 0.7023709510803222,
-        "momentum_score": 0.8215766072273254,
+        "confidence_lower": 0.30003886947631836,
+        "confidence_upper": 0.7000388694763184,
+        "momentum_score": 0.7990016746520996,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.431303"
+        "generated_at": "2026-12-15T08:34:25.984895"
       },
       {
-        "id": "401918260",
-        "home": "Louisville Cardinals",
-        "away": "Miami Hurricanes",
-        "date": "2026-12-13",
-        "venue": "KFC Yum! Center",
-        "pick": "Louisville Cardinals",
-        "home_prob": 0.500362978553772,
-        "win_probability": 0.500362978553772,
+        "id": "401912999",
+        "home": "Alabama Crimson Tide",
+        "away": "West Georgia Wolves",
+        "date": "2026-12-14",
+        "venue": "Coleman Coliseum",
+        "pick": "Alabama Crimson Tide",
+        "home_prob": 0.49996266803741457,
+        "win_probability": 0.49996266803741457,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.300362978553772,
-        "confidence_upper": 0.7003629785537719,
-        "momentum_score": 0.808726179599762,
+        "confidence_lower": 0.29996266803741456,
+        "confidence_upper": 0.6999626680374146,
+        "momentum_score": 0.8150701081752777,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.483359"
+        "generated_at": "2026-12-15T08:34:26.038473"
       },
       {
-        "id": "401912974",
-        "home": "Houston Cougars",
-        "away": "LSU Tigers",
-        "date": "2026-12-13",
-        "venue": "Toyota Center (Houston)",
-        "pick": "Houston Cougars",
-        "home_prob": 0.5006451687812805,
-        "win_probability": 0.5006451687812805,
+        "id": "401929021",
+        "home": "Akron Zips",
+        "away": "Cleveland State Vikings",
+        "date": "2026-12-14",
+        "venue": "James A. Rhodes Arena",
+        "pick": "Akron Zips",
+        "home_prob": 0.5004316237449646,
+        "win_probability": 0.5004316237449646,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3006451687812805,
-        "confidence_upper": 0.7006451687812805,
-        "momentum_score": 0.8123363769054412,
+        "confidence_lower": 0.3004316237449646,
+        "confidence_upper": 0.7004316237449646,
+        "momentum_score": 0.8085538530349732,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.535381"
+        "generated_at": "2026-12-15T08:34:26.090870"
       },
       {
-        "id": "401921429",
-        "home": "Iowa Hawkeyes",
-        "away": "Southern Jaguars",
-        "date": "2026-12-13",
-        "venue": "Carver-Hawkeye Arena",
-        "pick": "Iowa Hawkeyes",
-        "home_prob": 0.5004450880050659,
-        "win_probability": 0.5004450880050659,
+        "id": "401906898",
+        "home": "Florida Gators",
+        "away": "Bethune-Cookman Wildcats",
+        "date": "2026-12-14",
+        "venue": "Tower Hill Arena",
+        "pick": "Florida Gators",
+        "home_prob": 0.5002054060935974,
+        "win_probability": 0.5002054060935974,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3004450880050659,
-        "confidence_upper": 0.7004450880050659,
-        "momentum_score": 0.8094458675384522,
+        "confidence_lower": 0.3002054060935974,
+        "confidence_upper": 0.7002054060935974,
+        "momentum_score": 0.8112562394142151,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.588355"
+        "generated_at": "2026-12-15T08:34:26.144883"
       },
       {
-        "id": "401923186",
-        "home": "Notre Dame Fighting Irish",
-        "away": "Bowling Green Falcons",
-        "date": "2026-12-13",
-        "venue": "Purcell Pavilion",
-        "pick": "Notre Dame Fighting Irish",
-        "home_prob": 0.5002063222885131,
-        "win_probability": 0.5002063222885131,
+        "id": "401931635",
+        "home": "Florida A&M Rattlers",
+        "away": "Mobile Rams",
+        "date": "2026-12-14",
+        "venue": "Al Lawson Center",
+        "pick": "Florida A&M Rattlers",
+        "home_prob": 0.5011851235389709,
+        "win_probability": 0.5011851235389709,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3002063222885131,
-        "confidence_upper": 0.7002063222885131,
-        "momentum_score": 0.8088681268692016,
+        "confidence_lower": 0.3011851235389709,
+        "confidence_upper": 0.701185123538971,
+        "momentum_score": 0.8103634071350098,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.640229"
+        "generated_at": "2026-12-15T08:34:26.200479"
       },
       {
-        "id": "401919918",
-        "home": "Le Moyne Dolphins",
-        "away": "Kentucky Wildcats",
-        "date": "2026-12-13",
-        "venue": "Ted Grant Court",
-        "pick": "Le Moyne Dolphins",
-        "home_prob": 0.499499658870697,
-        "win_probability": 0.499499658870697,
+        "id": "401927973",
+        "home": "Stony Brook Seawolves",
+        "away": "Georgian Court Lions",
+        "date": "2026-12-14",
+        "venue": "Stony Brook Arena",
+        "pick": "Stony Brook Seawolves",
+        "home_prob": 0.52400553150177,
+        "win_probability": 0.52400553150177,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.299499658870697,
-        "confidence_upper": 0.699499658870697,
-        "momentum_score": 0.8003697800636291,
+        "confidence_lower": 0.32400553150176997,
+        "confidence_upper": 0.7240055315017699,
+        "momentum_score": 0.8000691437721252,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.692172"
+        "generated_at": "2026-12-15T08:34:26.234138"
       },
       {
-        "id": "401918009",
-        "home": "TCU Horned Frogs",
-        "away": "Penn State Lady Lions",
-        "date": "2026-12-13",
-        "venue": "Schollmaier Arena",
-        "pick": "TCU Horned Frogs",
-        "home_prob": 0.49986722917556764,
-        "win_probability": 0.49986722917556764,
+        "id": "401927953",
+        "home": "Lindenwood Lions",
+        "away": "Missouri Baptist Spartans",
+        "date": "2026-12-15",
+        "venue": "Hyland Arena",
+        "pick": "Lindenwood Lions",
+        "home_prob": 0.5010376944541931,
+        "win_probability": 0.5010376944541931,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29986722917556763,
-        "confidence_upper": 0.6998672291755677,
-        "momentum_score": 0.800756608247757,
+        "confidence_lower": 0.3010376944541931,
+        "confidence_upper": 0.7010376944541932,
+        "momentum_score": 0.8013190221786499,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.744180"
+        "generated_at": "2026-12-15T08:34:26.286283"
       },
       {
-        "id": "401916170",
-        "home": "Maryland Terrapins",
-        "away": "Mount St. Mary's Mountaineers",
-        "date": "2026-12-13",
-        "venue": "XFINITY Center",
-        "pick": "Maryland Terrapins",
-        "home_prob": 0.4987310091972351,
-        "win_probability": 0.4987310091972351,
+        "id": "401927940",
+        "home": "Hampton Lady Pirates",
+        "away": "Saint Francis Red Wolves",
+        "date": "2026-12-15",
+        "venue": "Convocation Center (VA)",
+        "pick": "Hampton Lady Pirates",
+        "home_prob": 0.5243653618812562,
+        "win_probability": 0.5243653618812562,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.2987310091972351,
-        "confidence_upper": 0.6987310091972352,
-        "momentum_score": 0.8055539131164551,
+        "confidence_lower": 0.32436536188125614,
+        "confidence_upper": 0.7243653618812562,
+        "momentum_score": 0.8045670235157013,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.796662"
+        "generated_at": "2026-12-15T08:34:26.320180"
       },
       {
-        "id": "401915600",
-        "home": "Ohio State Buckeyes",
-        "away": "Canisius Golden Griffins",
-        "date": "2026-12-13",
-        "venue": "Schottenstein Center",
-        "pick": "Ohio State Buckeyes",
-        "home_prob": 0.5014865694999695,
-        "win_probability": 0.5014865694999695,
+        "id": "401918615",
+        "home": "SE Louisiana Lady Lions",
+        "away": "Alabama State Lady Hornets",
+        "date": "2026-12-15",
+        "venue": "University Center",
+        "pick": "SE Louisiana Lady Lions",
+        "home_prob": 0.5006962016105652,
+        "win_probability": 0.5006962016105652,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3014865694999695,
-        "confidence_upper": 0.7014865694999695,
-        "momentum_score": 0.8224338865280152,
+        "confidence_lower": 0.30069620161056515,
+        "confidence_upper": 0.7006962016105651,
+        "momentum_score": 0.8136176192760467,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.849366"
+        "generated_at": "2026-12-15T08:34:26.373473"
       },
       {
-        "id": "401919688",
-        "home": "Illinois Fighting Illini",
-        "away": "Evansville Purple Aces",
-        "date": "2026-12-13",
-        "venue": "State Farm Center",
-        "pick": "Illinois Fighting Illini",
-        "home_prob": 0.5002354390144348,
-        "win_probability": 0.5002354390144348,
+        "id": "401918547",
+        "home": "Abilene Christian Wildcats",
+        "away": "Stetson Hatters",
+        "date": "2026-12-15",
+        "venue": "Moody Coliseum (Abilene)",
+        "pick": "Abilene Christian Wildcats",
+        "home_prob": 0.500937407875061,
+        "win_probability": 0.500937407875061,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.3002354390144348,
-        "confidence_upper": 0.7002354390144347,
-        "momentum_score": 0.8130450117588043,
+        "confidence_lower": 0.300937407875061,
+        "confidence_upper": 0.700937407875061,
+        "momentum_score": 0.8140376317501068,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.901273"
+        "generated_at": "2026-12-15T08:34:26.426059"
       },
       {
-        "id": "401916022",
-        "home": "Virginia Tech Hokies",
-        "away": "Campbell Fighting Camels",
-        "date": "2026-12-13",
-        "venue": "Cassell Coliseum",
-        "pick": "Virginia Tech Hokies",
-        "home_prob": 0.49980215969085695,
-        "win_probability": 0.49980215969085695,
+        "id": "401916075",
+        "home": "Lipscomb Bisons",
+        "away": "Samford Bulldogs",
+        "date": "2026-12-15",
+        "venue": "Allen Arena",
+        "pick": "Lipscomb Bisons",
+        "home_prob": 0.500022725200653,
+        "win_probability": 0.500022725200653,
         "raw_win_probability": 0.5,
         "pick_prob": 0.5,
         "confidence": "coinflip",
-        "confidence_lower": 0.29980215969085694,
-        "confidence_upper": 0.699802159690857,
-        "momentum_score": 0.8151108539104461,
+        "confidence_lower": 0.30002272520065304,
+        "confidence_upper": 0.700022725200653,
+        "momentum_score": 0.818901424407959,
         "is_guess": false,
         "signals": [
           "xgboost"
         ],
         "cal_note": " (actual 77% - historically higher)",
         "status": "pending",
-        "generated_at": "2026-12-14T02:29:26.952331"
+        "generated_at": "2026-12-15T08:34:26.478418"
+      },
+      {
+        "id": "401929799",
+        "home": "East Texas A&M Lions",
+        "away": "UNT Dallas Trailblazers",
+        "date": "2026-12-15",
+        "venue": "The Field House",
+        "pick": "East Texas A&M Lions",
+        "home_prob": 0.5025608029365539,
+        "win_probability": 0.5025608029365539,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3025608029365539,
+        "confidence_upper": 0.702560802936554,
+        "momentum_score": 0.8114168560504913,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.530958"
+      },
+      {
+        "id": "401907097",
+        "home": "Oklahoma State Cowgirls",
+        "away": "North Texas Mean Green",
+        "date": "2026-12-15",
+        "venue": "Gallagher-Iba Arena",
+        "pick": "Oklahoma State Cowgirls",
+        "home_prob": 0.49884936418533327,
+        "win_probability": 0.49884936418533327,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.29884936418533325,
+        "confidence_upper": 0.6988493641853333,
+        "momentum_score": 0.7990917599201203,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.582748"
+      },
+      {
+        "id": "401918710",
+        "home": "Arkansas State Red Wolves",
+        "away": "Mississippi Valley State Devilettes",
+        "date": "2026-12-15",
+        "venue": "First National Bank Arena",
+        "pick": "Arkansas State Red Wolves",
+        "home_prob": 0.4992427387237549,
+        "win_probability": 0.4992427387237549,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.2992427387237549,
+        "confidence_upper": 0.699242738723755,
+        "momentum_score": 0.8040272176265717,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.636417"
+      },
+      {
+        "id": "401917738",
+        "home": "UC San Diego Tritons",
+        "away": "Pacific Tigers",
+        "date": "2026-12-15",
+        "venue": "LionTree Arena",
+        "pick": "UC San Diego Tritons",
+        "home_prob": 0.500414597606659,
+        "win_probability": 0.500414597606659,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.30041459760665895,
+        "confidence_upper": 0.7004145976066589,
+        "momentum_score": 0.8086144828796387,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.689270"
+      },
+      {
+        "id": "401921622",
+        "home": "UC Irvine Anteaters",
+        "away": "New Mexico State Aggies",
+        "date": "2026-12-15",
+        "venue": "Bren Events Center",
+        "pick": "UC Irvine Anteaters",
+        "home_prob": 0.5011205455780029,
+        "win_probability": 0.5011205455780029,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.3011205455780029,
+        "confidence_upper": 0.701120545578003,
+        "momentum_score": 0.8202698349952697,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.741723"
+      },
+      {
+        "id": "401921499",
+        "home": "Cal State Bakersfield Roadrunners",
+        "away": "UTEP Miners",
+        "date": "2026-12-15",
+        "venue": "Icardo Center",
+        "pick": "Cal State Bakersfield Roadrunners",
+        "home_prob": 0.4996488946914673,
+        "win_probability": 0.4996488946914673,
+        "raw_win_probability": 0.5,
+        "pick_prob": 0.5,
+        "confidence": "coinflip",
+        "confidence_lower": 0.29964889469146727,
+        "confidence_upper": 0.6996488946914673,
+        "momentum_score": 0.7965526127815247,
+        "is_guess": false,
+        "signals": [
+          "xgboost"
+        ],
+        "cal_note": " (actual 77% - historically higher)",
+        "status": "pending",
+        "generated_at": "2026-12-15T08:34:26.794409"
       }
     ]
   },
@@ -258572,7 +259154,7 @@
     "upset_alerts": []
   },
   "betting_picks": {
-    "generated_at": "2026-12-14T02:29:27.253002",
+    "generated_at": "2026-12-15T08:34:27.095248",
     "safe_bet": null,
     "value_bet": null,
     "longshot": null,
@@ -258580,32 +259162,32 @@
   },
   "running_record": {
     "nfl": {
-      "wins": 223,
-      "losses": 229
+      "wins": 230,
+      "losses": 234
     },
     "nba": {
-      "wins": 152,
-      "losses": 112
+      "wins": 155,
+      "losses": 113
     },
     "mlb": {
       "wins": 1251,
       "losses": 1101
     },
     "nhl": {
-      "wins": 203,
+      "wins": 205,
       "losses": 176
     },
     "ncaaf": {
       "wins": 296,
-      "losses": 132
+      "losses": 133
     },
     "ncaabm": {
-      "wins": 105,
-      "losses": 38
+      "wins": 106,
+      "losses": 40
     },
     "ncaabw": {
-      "wins": 163,
-      "losses": 50
+      "wins": 173,
+      "losses": 52
     }
   },
   "training_record": {
@@ -262814,44 +263396,8 @@
   },
   "edge": {
     "version": "1.0",
-    "last_updated": "2026-12-14T02:26:51.987521",
+    "last_updated": "2026-12-15T08:29:45.386681",
     "line_history": {
-      "401873107": {
-        "sport": "nfl",
-        "home_team": "pittsburgh steelers",
-        "away_team": "houston texans",
-        "game_date": "2026-12-07",
-        "snapshots": [
-          {
-            "timestamp": "2026-12-03T13:13:03.935649",
-            "spread": 2.388888888888889,
-            "total": null,
-            "home_ml": 114.88888888888889
-          },
-          {
-            "timestamp": "2026-12-04T19:40:35.995970",
-            "spread": 2.111111111111111,
-            "total": null,
-            "home_ml": 112.33333333333333
-          },
-          {
-            "timestamp": "2026-12-05T19:11:02.446552",
-            "spread": 1.8888888888888888,
-            "total": null,
-            "home_ml": 110.11111111111111
-          },
-          {
-            "timestamp": "2026-12-06T19:08:38.182327",
-            "spread": 2.0,
-            "total": null,
-            "home_ml": 110.88888888888889
-          }
-        ],
-        "opening_spread": 2.388888888888889,
-        "current_spread": 2.0,
-        "opening_ml": 114.88888888888889,
-        "total_movement": -0.38888888888888884
-      },
       "401873108": {
         "sport": "nfl",
         "home_team": "seattle seahawks",
@@ -268560,7 +269106,7 @@
         "confidence": 0.4,
         "key_signals": [],
         "prob_adjustment": 0.0,
-        "fetched_at": "2026-12-14T02:25:22.976503"
+        "fetched_at": "2026-12-15T08:27:49.856466"
       },
       "401873119": {
         "game_id": "401873119",
@@ -268807,7 +269353,7 @@
         "confidence": 0.4,
         "key_signals": [],
         "prob_adjustment": 0.0,
-        "fetched_at": "2026-12-14T02:25:27.039708"
+        "fetched_at": "2026-12-15T08:27:45.764117"
       },
       "401873123": {
         "game_id": "401873123",
@@ -268826,7 +269372,7 @@
         "confidence": 0.4,
         "key_signals": [],
         "prob_adjustment": 0.0,
-        "fetched_at": "2026-12-14T02:25:31.081020"
+        "fetched_at": "2026-12-15T08:27:53.951027"
       },
       "401937107": {
         "game_id": "401937107",
@@ -270385,6 +270931,1032 @@
         "key_signals": [],
         "prob_adjustment": 0.0,
         "fetched_at": "2026-12-14T02:26:51.987216"
+      },
+      "401910102": {
+        "game_id": "401910102",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:27:58.055206"
+      },
+      "401910103": {
+        "game_id": "401910103",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:02.163010"
+      },
+      "401892924": {
+        "game_id": "401892924",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:06.325227"
+      },
+      "401892925": {
+        "game_id": "401892925",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:10.451345"
+      },
+      "401874403": {
+        "game_id": "401874403",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:14.564173"
+      },
+      "401874404": {
+        "game_id": "401874404",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:18.695676"
+      },
+      "401932016": {
+        "game_id": "401932016",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:22.819591"
+      },
+      "401874405": {
+        "game_id": "401874405",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:26.960934"
+      },
+      "401874406": {
+        "game_id": "401874406",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:31.102827"
+      },
+      "401874295": {
+        "game_id": "401874295",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:35.240885"
+      },
+      "401874296": {
+        "game_id": "401874296",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:39.374607"
+      },
+      "401874297": {
+        "game_id": "401874297",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:43.460487"
+      },
+      "401935634": {
+        "game_id": "401935634",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:47.584634"
+      },
+      "401874298": {
+        "game_id": "401874298",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:51.681029"
+      },
+      "401935635": {
+        "game_id": "401935635",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:55.790395"
+      },
+      "401874407": {
+        "game_id": "401874407",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:28:59.870913"
+      },
+      "401874408": {
+        "game_id": "401874408",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:03.979557"
+      },
+      "401874409": {
+        "game_id": "401874409",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:08.168656"
+      },
+      "401874410": {
+        "game_id": "401874410",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:12.295230"
+      },
+      "401874411": {
+        "game_id": "401874411",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:16.428700"
+      },
+      "401874412": {
+        "game_id": "401874412",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:20.560331"
+      },
+      "401874413": {
+        "game_id": "401874413",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:24.698093"
+      },
+      "401915245": {
+        "game_id": "401915245",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:28.819337"
+      },
+      "401874414": {
+        "game_id": "401874414",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:32.973103"
+      },
+      "401874415": {
+        "game_id": "401874415",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:37.102434"
+      },
+      "401874416": {
+        "game_id": "401874416",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:41.242678"
+      },
+      "401874417": {
+        "game_id": "401874417",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385341"
+      },
+      "401874418": {
+        "game_id": "401874418",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385454"
+      },
+      "401874419": {
+        "game_id": "401874419",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385514"
+      },
+      "401874420": {
+        "game_id": "401874420",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385565"
+      },
+      "401874422": {
+        "game_id": "401874422",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385609"
+      },
+      "401874423": {
+        "game_id": "401874423",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385648"
+      },
+      "401915453": {
+        "game_id": "401915453",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385685"
+      },
+      "401874424": {
+        "game_id": "401874424",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385722"
+      },
+      "401874425": {
+        "game_id": "401874425",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385794"
+      },
+      "401874426": {
+        "game_id": "401874426",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385836"
+      },
+      "401874427": {
+        "game_id": "401874427",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385873"
+      },
+      "401874428": {
+        "game_id": "401874428",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385908"
+      },
+      "401874299": {
+        "game_id": "401874299",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385943"
+      },
+      "401874429": {
+        "game_id": "401874429",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.385979"
+      },
+      "401874396": {
+        "game_id": "401874396",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386015"
+      },
+      "401874430": {
+        "game_id": "401874430",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386050"
+      },
+      "401874431": {
+        "game_id": "401874431",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386085"
+      },
+      "401874320": {
+        "game_id": "401874320",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386119"
+      },
+      "401874342": {
+        "game_id": "401874342",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386153"
+      },
+      "401874321": {
+        "game_id": "401874321",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386188"
+      },
+      "401874432": {
+        "game_id": "401874432",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386222"
+      },
+      "401874433": {
+        "game_id": "401874433",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386257"
+      },
+      "401923399": {
+        "game_id": "401923399",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386290"
+      },
+      "401874395": {
+        "game_id": "401874395",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386325"
+      },
+      "401874300": {
+        "game_id": "401874300",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386359"
+      },
+      "401874301": {
+        "game_id": "401874301",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386394"
+      },
+      "401874322": {
+        "game_id": "401874322",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386428"
+      },
+      "401921890": {
+        "game_id": "401921890",
+        "home_team_sentiment": 0.0,
+        "away_team_sentiment": 0.0,
+        "sentiment_delta": 0.0,
+        "home_injury_score": 0.0,
+        "away_injury_score": 0.0,
+        "home_morale_score": 0.0,
+        "away_morale_score": 0.0,
+        "home_reporter_score": 0.0,
+        "away_reporter_score": 0.0,
+        "home_social_score": 0.0,
+        "away_social_score": 0.0,
+        "sources_counted": 0,
+        "confidence": 0.4,
+        "key_signals": [],
+        "prob_adjustment": 0.0,
+        "fetched_at": "2026-12-15T08:29:45.386464"
       }
     },
     "reporter_accounts": {
@@ -270561,28 +272133,6 @@
     "prediction_markets": {},
     "signal_accuracy": {
       "_processed_ids": [
-        "401892568",
-        "401892569",
-        "401892570",
-        "401892571",
-        "401892572",
-        "401892573",
-        "401892574",
-        "401909868",
-        "401909869",
-        "401909870",
-        "401909871",
-        "401892582",
-        "401909877",
-        "401892585",
-        "401909881",
-        "401909882",
-        "401909883",
-        "401909884",
-        "401909885",
-        "401892596",
-        "401892601",
-        "401892602",
         "401892603",
         "401892600",
         "401909277",
@@ -271060,7 +272610,29 @@
         "401924636",
         "401907096",
         "401907171",
-        "401921438"
+        "401921438",
+        "401910098",
+        "401910099",
+        "401910100",
+        "401910101",
+        "401892922",
+        "401892923",
+        "401874421",
+        "401921705",
+        "401921136",
+        "401920432",
+        "401918847",
+        "401927110",
+        "401918260",
+        "401912974",
+        "401921429",
+        "401923186",
+        "401919918",
+        "401918009",
+        "401916170",
+        "401915600",
+        "401919688",
+        "401916022"
       ],
       "mlb": {
         "sentiment": {
@@ -271109,7 +272681,7 @@
   },
   "scout": {
     "version": "1.0",
-    "last_updated": "2026-12-14T02:27:03.245053",
+    "last_updated": "2026-12-15T08:29:50.040546",
     "players": {},
     "officials": {
       "nfl": {},
@@ -271610,7 +273182,7 @@
         "home_pwi_loss": 0.0,
         "away_pwi_loss": 0.0,
         "confidence": 0.5,
-        "updated_at": "2026-12-14T02:26:52.558100"
+        "updated_at": "2026-12-15T08:29:46.746611"
       },
       "401873119": {
         "home_adjustment": 0.0,
@@ -271740,7 +273312,7 @@
         "home_pwi_loss": 0.0,
         "away_pwi_loss": 0.0,
         "confidence": 0.5,
-        "updated_at": "2026-12-14T02:26:53.164144"
+        "updated_at": "2026-12-15T08:29:46.085839"
       },
       "401873123": {
         "home_adjustment": 0.0,
@@ -271750,7 +273322,7 @@
         "home_pwi_loss": 0.0,
         "away_pwi_loss": 0.0,
         "confidence": 0.5,
-        "updated_at": "2026-12-14T02:26:53.727012"
+        "updated_at": "2026-12-15T08:29:47.359691"
       },
       "401937107": {
         "home_adjustment": 0.0,
@@ -272571,6 +274143,546 @@
         "away_pwi_loss": 0.0,
         "confidence": 0.5,
         "updated_at": "2026-12-14T02:27:03.244946"
+      },
+      "401910102": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:48.037463"
+      },
+      "401910103": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:48.754480"
+      },
+      "401892924": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:49.423394"
+      },
+      "401892925": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.039961"
+      },
+      "401874403": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.039991"
+      },
+      "401874404": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040003"
+      },
+      "401932016": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040013"
+      },
+      "401874405": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040022"
+      },
+      "401874406": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040032"
+      },
+      "401874295": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040040"
+      },
+      "401874296": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040048"
+      },
+      "401874297": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040057"
+      },
+      "401935634": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040065"
+      },
+      "401874298": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040074"
+      },
+      "401935635": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040083"
+      },
+      "401874407": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040092"
+      },
+      "401874408": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040100"
+      },
+      "401874409": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040109"
+      },
+      "401874410": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040117"
+      },
+      "401874411": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040126"
+      },
+      "401874412": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040135"
+      },
+      "401874413": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040144"
+      },
+      "401915245": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040152"
+      },
+      "401874414": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040161"
+      },
+      "401874415": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040170"
+      },
+      "401874416": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040179"
+      },
+      "401874417": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040215"
+      },
+      "401874418": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040223"
+      },
+      "401874419": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040232"
+      },
+      "401874420": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040241"
+      },
+      "401874422": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040250"
+      },
+      "401874423": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040258"
+      },
+      "401915453": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040267"
+      },
+      "401874424": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040275"
+      },
+      "401874425": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040283"
+      },
+      "401874426": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040291"
+      },
+      "401874427": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040300"
+      },
+      "401874428": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040308"
+      },
+      "401874299": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040316"
+      },
+      "401874429": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040325"
+      },
+      "401874396": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040333"
+      },
+      "401874430": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040341"
+      },
+      "401874431": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040349"
+      },
+      "401874320": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040359"
+      },
+      "401874342": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040367"
+      },
+      "401874321": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040375"
+      },
+      "401874432": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040384"
+      },
+      "401874433": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040392"
+      },
+      "401923399": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040400"
+      },
+      "401874395": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040409"
+      },
+      "401874300": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040416"
+      },
+      "401874301": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040424"
+      },
+      "401874322": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040431"
+      },
+      "401921890": {
+        "home_adjustment": 0.0,
+        "away_adjustment": 0.0,
+        "home_missing_players": [],
+        "away_missing_players": [],
+        "home_pwi_loss": 0.0,
+        "away_pwi_loss": 0.0,
+        "confidence": 0.5,
+        "updated_at": "2026-12-15T08:29:50.040439"
       }
     },
     "official_assignments": {},
@@ -272578,7 +274690,7 @@
     "cache": {},
     "error_log": []
   },
-  "last_saved": "2026-12-14T02:29:30.970111",
+  "last_saved": "2026-12-15T08:34:35.361234",
   "transformer": {
     "trained": true,
     "sports_active": [
@@ -272672,14 +274784,14 @@
     "nba_possession_available": false
   },
   "audit": {
-    "last_run": "2026-12-14T02:29:30.970024",
+    "last_run": "2026-12-15T08:34:35.361160",
     "significant_biases": [],
     "clean_segments": [],
     "total_predictions_analyzed": 0,
     "last_significant_finding": null
   },
   "baseline": {
-    "last_evaluated": "2026-12-14T02:29:30.970042",
+    "last_evaluated": "2026-12-15T08:34:35.361179",
     "system_accuracy": {},
     "baseline_accuracy": {
       "always_home": {},
@@ -272692,7 +274804,7 @@
     "alarm_count": 0
   },
   "portfolio": {
-    "last_updated": "2026-12-14T02:29:30.970083",
+    "last_updated": "2026-12-15T08:34:35.361227",
     "recommended_bets": [],
     "total_at_risk": 0.0,
     "bankroll_units": 100.0
